@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beemöte — Framework de Criação de Conteúdo</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Estilos — edite css/framework.css para mudar visual -->
+  <link rel="stylesheet" href="css/framework.css">
+
+</head>
+<body>
+<div class="shell">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-bee"><span class="bee">bee</span><span class="mote">möte</span> 🦛</div>
+    <div class="brand-sub">Framework de Conteúdo</div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-group-label">Marca</div>
+    <a class="nav-item active" href="#marca"><span class="nav-dot" style="background:var(--lime)"></span>Identidade Beemöte</a>
+    <a class="nav-item" href="#icp"><span class="nav-dot" style="background:var(--purple2)"></span>ICP Industrial</a>
+    <div class="nav-group-label" style="margin-top:6px">Sistema</div>
+    <a class="nav-item" href="#fundamentos"><span class="nav-dot" style="background:var(--lime)"></span>Fundamentos</a>
+    <a class="nav-item" href="#erl"><span class="nav-dot" style="background:var(--purple2)"></span>Sistema ERL</a>
+    <div class="nav-group-label" style="margin-top:6px">Criação</div>
+    <a class="nav-item" href="#base"><span class="nav-dot" style="background:var(--lime)"></span>Base de Conteúdos</a>
+    <a class="nav-item" href="#roteiro"><span class="nav-dot" style="background:var(--purple2)"></span>Guia de Roteiro</a>
+    <a class="nav-item" href="#planner"><span class="nav-dot" style="background:var(--lime)"></span>Planner Semanal</a>
+    <div class="nav-group-label" style="margin-top:6px">Performance</div>
+    <a class="nav-item" href="#virais"><span class="nav-dot" style="background:var(--purple2)"></span>Fatores Virais</a>
+    <a class="nav-item" href="#kpis"><span class="nav-dot" style="background:var(--lime)"></span>KPIs</a>
+    <a class="nav-item" href="#objecoes"><span class="nav-dot" style="background:var(--purple2)"></span>Objeções do ICP</a>
+    <div class="nav-group-label" style="margin-top:6px">Entregas</div>
+    <a class="nav-item" href="#arquitetura"><span class="nav-dot" style="background:var(--lime)"></span>Arquitetura de Entregas</a>
+  </nav>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="topbar-brand"><span class="bee">bee</span><span class="mote">möte</span></div>
+      <span class="topbar-sep">/</span>
+      <span class="topbar-title">Framework de Criação de Conteúdo</span>
+    </div>
+    <div class="topbar-right">
+      <span class="tbadge">v2.0</span>
+      <span class="tbadge" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">● Ativo</span>
+      <span class="tbadge" style="color:var(--purple2);border-color:rgba(139,92,246,0.3)">B2B Industrial</span>
+      <button onclick="openMetodos()" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;padding:6px 16px;border-radius:4px;border:none;cursor:pointer;background:var(--lime);color:#000;font-weight:700;transition:opacity 0.15s;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">⚡ Métodos</button>
+      <button onclick="openArquitetura()" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;padding:6px 16px;border-radius:4px;border:1px solid rgba(198,241,53,0.35);cursor:pointer;background:transparent;color:var(--lime);font-weight:700;transition:all 0.15s;" onmouseover="this.style.background='rgba(198,241,53,0.08)'" onmouseout="this.style.background='transparent'">🏗 Arquitetura</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero-section">
+    <div class="hero-eyebrow">Grandeza em cada movimento</div>
+    <h1 class="hero-title">Framework de<br><em>Conteúdo Beemöte</em></h1>
+    <p class="hero-desc">Sistema estratégico de criação de conteúdo para empresas industriais B2B técnicas. Da mentalidade à execução — com ICP, método D.O.M.I.N.A.R. e base de conteúdos mapeada.</p>
+    <div class="hero-pills">
+      <span class="hero-pill active">LinkedIn</span>
+      <span class="hero-pill active">Instagram / Reels</span>
+      <span class="hero-pill active">YouTube</span>
+      <span class="hero-pill">Sul & Sudeste</span>
+      <span class="hero-pill">B2B Técnico</span>
+      <span class="hero-pill">R$1,2M–R$24M/ano</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       01 IDENTIDADE BEEMOTE
+  ════════════════════════════════════════ -->
+  <section class="section" id="marca">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>01 — Identidade</div>
+      <h2 class="section-title">A Marca Beemöte</h2>
+      <p class="section-desc">Onde o mito encontra a estratégia. Cada elemento da marca carrega significado estratégico.</p>
+    </div>
+
+    <!-- DNA -->
+    <div class="g3" style="margin-bottom:14px">
+      <div class="card bl-lime">
+        <div class="card-icon bg-lime">🐝</div>
+        <div class="card-title c-lime">bee</div>
+        <div class="card-body">Organização, <strong>Precisão</strong> e Inovação. A colmeia como modelo de excelência: estruturas complexas construídas por esforços coordenados e milimétricos.</div>
+      </div>
+      <div class="card" style="border-color:rgba(198,241,53,0.15)">
+        <div class="card-icon" style="background:rgba(198,241,53,0.08)">🦛</div>
+        <div class="card-title">hipopótamo</div>
+        <div class="card-body">Coragem, <strong>Resiliência</strong> e Magnitude. Calma sob pressão, força decisiva quando necessário. O animal mais letal da savana — que parece tranquilo.</div>
+      </div>
+      <div class="card bl-purple">
+        <div class="card-icon bg-purple">🔮</div>
+        <div class="card-title c-purple">möte</div>
+        <div class="card-body">União, <strong>Colaboração</strong> e Multidisciplinaridade. O encontro de especialidades que nenhuma empresa consegue ter sozinha.</div>
+      </div>
+    </div>
+
+    <div class="hl hl-lime" style="margin-bottom:20px">
+      <strong>Tagline principal:</strong> "Grandeza em cada movimento" — Para mover o que é grande, é preciso inteligência no pequeno.<br><br>
+      <strong>Posicionamento:</strong> A consultoria que une a magnitude do crescimento com a estratégia pragmática da execução. Não é design. É <em>engenharia de domínio de marca.</em>
+    </div>
+
+    <!-- DOMINAR -->
+    <div style="margin-bottom:14px">
+      <span style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem">Método D.O.M.I.N.A.R.</span>
+      <p style="font-size:0.78rem;color:var(--muted2);margin-top:4px">Os 7 pilares estratégicos que transformam empresa em marca dominante.</p>
+    </div>
+    <div class="dominar-grid" style="margin-bottom:10px">
+      <div class="dominar-card">
+        <div class="dc-letter">D</div>
+        <div class="dc-name">Domínio</div>
+        <div class="dc-desc">Arquétipo de poder. A marca representa uma força simbólica — líder, rebelde, sábia ou exploradora. Sem arquétipo claro, a marca vira genérica.</div>
+      </div>
+      <div class="dominar-card">
+        <div class="dc-letter">O</div>
+        <div class="dc-name">Origem</div>
+        <div class="dc-desc">Mitologia da marca. Marcas comuns contam história. Marcas dominantes criam mitologia. Define qual universo simbólico a marca habita.</div>
+      </div>
+      <div class="dominar-card">
+        <div class="dc-letter">M</div>
+        <div class="dc-name">Marca-Símbolo</div>
+        <div class="dc-desc">Identidade icônica. Não é só logotipo — é símbolo proprietário que funciona sozinho, vira estampa, vira cultura. Reconhecido sem o nome.</div>
+      </div>
+      <div class="dominar-card">
+        <div class="dc-letter">I</div>
+        <div class="dc-name">Imersão</div>
+        <div class="dc-desc">Experiência e universo visual. A marca precisa ser vivida, não só vista. A pessoa não compra um produto — ela entra no mundo da marca.</div>
+      </div>
+    </div>
+    <div class="dominar-grid2">
+      <div class="dominar-card">
+        <div class="dc-letter">N</div>
+        <div class="dc-name">Narrativa Contínua</div>
+        <div class="dc-desc">Saga da marca. Funciona como série da Netflix — temporadas, capítulos, missões. Produto vira episódio. Cliente vira fã.</div>
+      </div>
+      <div class="dominar-card">
+        <div class="dc-letter">A</div>
+        <div class="dc-name">Alcance</div>
+        <div class="dc-desc">Expansão de territórios. Marca que domina não fica em um nicho. Pergunta central: onde essa marca pode existir sem perder sua essência?</div>
+      </div>
+      <div class="dominar-card">
+        <div class="dc-letter">R</div>
+        <div class="dc-name">Ritual</div>
+        <div class="dc-desc">Comportamento e tribo. Marcas fortes criam rituais sociais. Define como o cliente se comporta, o que sente e como demonstra pertencimento.</div>
+      </div>
+    </div>
+
+    <div class="hl hl-purple" style="margin-top:16px">
+      <strong>O argumento de venda Beemöte:</strong> Você não está vendendo "logo e identidade visual". Você está vendendo <em>"um universo de marca que conquista territórios e cria tribos."</em> Não é design. É engenharia de domínio de marca.
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       02 ICP
+  ════════════════════════════════════════ -->
+  <section class="section" id="icp">
+    <div class="section-header">
+      <div class="section-eyebrow c-purple"><span class="ey-line" style="background:var(--purple2)"></span>02 — ICP</div>
+      <h2 class="section-title">Perfil do Cliente Ideal</h2>
+      <p class="section-desc">Empresas industriais B2B técnicas — Sul e Sudeste. Cresceram pelo produto, travam pelo posicionamento.</p>
+    </div>
+
+    <div class="icp-grid">
+      <div class="icp-card">
+        <div class="icp-title"><span>🏭</span> Quem é</div>
+        <div class="icp-list">
+          <div class="icp-item"><strong>Faturamento:</strong> R$ 1,2M a R$24M/ano</div>
+          <div class="icp-item"><strong>Funcionários:</strong> 10 a 120 colaboradores</div>
+          <div class="icp-item"><strong>Decisor:</strong> Sócio-fundador, Dir. Geral ou Comercial (38–58 anos)</div>
+          <div class="icp-item"><strong>Formação:</strong> Engenheiro ou técnico que virou empreendedor</div>
+          <div class="icp-item"><strong>Ticket Beemöte:</strong> R$15K a R$60K por engajamento</div>
+        </div>
+      </div>
+      <div class="icp-card">
+        <div class="icp-title"><span>🗺️</span> Onde está</div>
+        <div class="icp-list">
+          <div class="icp-item"><strong>SP:</strong> Grande SP, ABC, Campinas, Sorocaba, SJC</div>
+          <div class="icp-item"><strong>Sul:</strong> Curitiba, Joinville, Blumenau, Caxias, POA</div>
+          <div class="icp-item"><strong>MG:</strong> BH, Contagem, Betim, triângulo mineiro</div>
+          <div class="icp-item"><strong>Setores:</strong> Automação, hidráulica, NRs, máquinas sob encomenda, integradores</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="g3" style="margin-bottom:14px">
+      <div class="card">
+        <div class="card-title" style="margin-bottom:8px">🩸 3 Dores Principais</div>
+        <div class="icp-list">
+          <div class="icp-item">Perde contrato para concorrente mais barato — mesmo sendo melhor</div>
+          <div class="icp-item">Crescimento travado no teto do esforço pessoal do sócio</div>
+          <div class="icp-item">Faturamento imprevisível, dependente de indicação</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="margin-bottom:8px">✅ 3 Ganhos Desejados</div>
+        <div class="icp-list">
+          <div class="icp-item">Cobrar mais sem perder cliente — narrativa que justifica preço</div>
+          <div class="icp-item">Ser reconhecido como referência no nicho antes de chegar</div>
+          <div class="icp-item">Processo comercial previsível que funcione sem ele no centro</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title" style="margin-bottom:8px">📺 Onde Consome</div>
+        <div class="icp-list">
+          <div class="icp-item"><strong>LinkedIn</strong> — consome mais do que publica</div>
+          <div class="icp-item"><strong>WhatsApp</strong> — decisões acontecem aqui</div>
+          <div class="icp-item">Feiras: FEIMEC, Automação, Hannover Messe BR</div>
+          <div class="icp-item">Grupos fechados e associações do setor</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="card" style="border-color:rgba(198,241,53,0.2)">
+        <div class="card-title c-lime" style="margin-bottom:8px">🟢 Green Flags — Bom Cliente</div>
+        <div class="icp-list">
+          <div class="icp-item">Perdeu contrato por preço recentemente e ficou <strong>indignado</strong></div>
+          <div class="icp-item">Produto comprovado + clientes satisfeitos + faturamento <strong>estagnado</strong></div>
+          <div class="icp-item">Sócio reconhece que <strong>"poderia cobrar mais"</strong> mas não sabe como</div>
+        </div>
+      </div>
+      <div class="card" style="border-color:rgba(239,68,68,0.2)">
+        <div class="card-title" style="color:#F87171;margin-bottom:8px">🔴 Red Flags — Desqualificar</div>
+        <div class="icp-list">
+          <div class="icp-item">Acredita que o problema é <strong>só falta de vendedor</strong></div>
+          <div class="icp-item">Faturamento abaixo de R$100K/mês ou instabilidade financeira severa</div>
+          <div class="icp-item">Sócio não disposto a <strong>se envolver ativamente</strong> no processo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       03 FUNDAMENTOS
+  ════════════════════════════════════════ -->
+  <section class="section" id="fundamentos">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>03 — Fundamentos</div>
+      <h2 class="section-title">Mentalidade & Princípios</h2>
+      <p class="section-desc">Os pilares que guiam toda decisão de conteúdo da Beemöte.</p>
+    </div>
+
+    <div class="g2" style="margin-bottom:14px">
+      <div class="card bl-lime">
+        <div class="card-icon bg-lime">🎯</div>
+        <div class="card-title c-lime">Customer Centric</div>
+        <div class="card-body">Não "vendemos consultoria de marca". Servimos <strong>empresas industriais técnicas que querem parar de competir por preço e dominar seus mercados.</strong> O cliente no centro abre múltiplas ofertas para a mesma empresa.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon" style="background:rgba(198,241,53,0.06)">🔗</div>
+        <div class="card-title">Relacionamento é inimigo do CAC</div>
+        <div class="card-body">O ICP industrial compra por <strong>confiança e referência</strong>, não por anúncio. Quem mantém relacionamento via conteúdo não precisa pagar para atingir o decisor de novo. <strong>Trabalhe a base de contatos técnicos.</strong></div>
+      </div>
+    </div>
+
+    <div class="g3" style="margin-bottom:14px">
+      <div class="card">
+        <div class="card-icon bg-lime">⚖️</div>
+        <div class="card-title c-lime">Balança da Reciprocidade</div>
+        <div class="card-body"><strong>Conteúdo &gt; Oferta.</strong> O decisor industrial é cético. Ele precisa ser educado antes de ser abordado. Quanto mais valor antes da venda, menor a resistência.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon bg-purple">⚡</div>
+        <div class="card-title c-purple">Alavancagem</div>
+        <div class="card-body">Um artigo LinkedIn → YouTube → Reels → carrossel → newsletter. O ICP consome em múltiplos momentos. <strong>Um conteúdo técnico bem feito alimenta semanas.</strong></div>
+      </div>
+      <div class="card">
+        <div class="card-icon bg-lime">🧪</div>
+        <div class="card-title c-lime">Etapa Conscientizadora</div>
+        <div class="card-body">Apenas 3% está pronto para comprar. <strong>Os outros 97% precisam primeiro entender que o problema deles é de posicionamento</strong>, não de vendedor ou preço.</div>
+      </div>
+    </div>
+
+    <div class="g2" style="margin-bottom:20px">
+      <div class="card">
+        <div class="card-icon" style="background:rgba(198,241,53,0.08)">🧲</div>
+        <div class="card-title c-lime">Atrair e Repelir</div>
+        <div class="card-body">Conteúdo que <strong>nomeia o segmento industrial explicitamente repele os errados</strong>. Exemplos: "Se você tem empresa de automação…", "Para diretores de empresas de engenharia no Sul…". O ICP se sente visto. O não-ICP passa adiante.</div>
+      </div>
+      <div class="card">
+        <div class="card-icon bg-purple">🔍</div>
+        <div class="card-title c-purple">Modelagem de Campeões</div>
+        <div class="card-body">Veja o que funciona para consultorias B2B técnicas nos EUA (LinkedIn de Simon Sinek, HBR, McKinsey Insights) e adapte para o industrial brasileiro. <strong>O que funciona em inglês, editado em português com contexto local, vira ouro.</strong></div>
+      </div>
+    </div>
+
+    <div style="margin-bottom:10px"><span style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)">Checklist de Mentalidade</span></div>
+    <div class="checklist">
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Conteúdo nomeia o ICP industrial explicitamente</strong><span>"Engenheiros que viraram empreendedores", "empresas de automação no Sul"</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Balança favorece conteúdo sobre oferta</strong><span>No mínimo 4 conteúdos de valor para cada CTA de venda</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Conteúdo tem estratégia de alavancagem definida</strong><span>Cada peça longa já tem derivados planejados antes de ser criada</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Tom de voz combina os 3 modos</strong><span>Direto/provocador + técnico/autoritativo + estratégico/consultivo</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Conteúdo endereça a etapa conscientizadora</strong><span>Estamos educando os 97% que ainda não sabem que o problema é posicionamento</span></div></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       04 ERL
+  ════════════════════════════════════════ -->
+  <section class="section" id="erl">
+    <div class="section-header">
+      <div class="section-eyebrow c-purple"><span class="ey-line" style="background:var(--purple2)"></span>04 — Sistema ERL</div>
+      <h2 class="section-title">Entrada → Relacionamento → Lucro</h2>
+      <p class="section-desc">O sistema de funis aplicado ao contexto B2B industrial. Clique para expandir cada estágio.</p>
+    </div>
+
+    <div class="erl-wrap">
+      <div class="erl-stage open" style="border-color:rgba(198,241,53,0.2)">
+        <div class="erl-head" onclick="toggleERL(this)">
+          <span class="erl-num">01</span>
+          <div><div class="erl-label c-lime">E — Entrada</div><div class="erl-sub">Fazer o decisor industrial te encontrar antes de precisar de você.</div></div>
+          <span class="erl-chev">▼</span>
+        </div>
+        <div class="erl-body">
+          <div class="erl-inner">
+            <p class="erl-desc">O engenheiro-empreendedor não busca consultoria — ele busca <strong>respostas para dores específicas</strong>. O conteúdo de entrada nomeia a dor e aparece quando ele está procurando.</p>
+            <ul class="list">
+              <li><strong>LinkedIn Orgânico</strong> — artigos e posts que nomeiam a dor do industrial ("Por que empresas técnicas excelentes perdem para concorrentes mediocres")</li>
+              <li><strong>YouTube</strong> — vídeos educativos longos sobre posicionamento B2B industrial</li>
+              <li><strong>Reels/Instagram</strong> — cortes provocadores de conteúdos longos para awareness</li>
+              <li><strong>Conteúdo Eterno + Impulsionado</strong> — posts atemporais sobre guerra de preço, dependência de indicação, crescimento travado</li>
+              <li><strong>Pós-feira</strong> — conteúdo contextualizado após FEIMEC, Automação, Hannover Messe</li>
+            </ul>
+            <div class="hl hl-lime" style="margin-top:14px"><strong>Dica B2B:</strong> O decisor industrial consome LinkedIn no final do dia ou em deslocamento. Posts publicados entre 18h–20h ou terças/quartas têm maior alcance no perfil desse público.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="erl-stage" style="border-color:rgba(107,63,240,0.25)">
+        <div class="erl-head" onclick="toggleERL(this)">
+          <span class="erl-num">02</span>
+          <div><div class="erl-label c-purple">R — Relacionamento</div><div class="erl-sub">Construir confiança com quem já te conhece — sem pagar para alcançar de novo.</div></div>
+          <span class="erl-chev">▼</span>
+        </div>
+        <div class="erl-body">
+          <div class="erl-inner">
+            <p class="erl-desc">O ICP industrial <strong>compra por confiança construída ao longo do tempo</strong>. O ciclo de decisão é de 30 a 90 dias. O relacionamento é o que mantém a Beemöte presente durante esse período.</p>
+            <ul class="list">
+              <li><strong>Newsletter semanal</strong> — canal sem algoritmo, direto para o inbox do decisor</li>
+              <li><strong>Série de carrosséis</strong> — conteúdo técnico-estratégico aprofundado no LinkedIn</li>
+              <li><strong>Cortes de live/entrevistas</strong> — com especialistas do setor industrial</li>
+              <li><strong>Cases e estudos de caso</strong> — empresas industriais que transformaram posicionamento em resultado</li>
+              <li><strong>Lives/Webinários temáticos</strong> — "Como empresas de automação saem da guerra de preço"</li>
+            </ul>
+            <div class="hl hl-purple" style="margin-top:14px"><strong>Sistema de Replay:</strong> Webinários e lives gravados → cadastro qualificatório → acesso ao replay → botão WhatsApp comercial. Cada evento vira ativo permanente.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="erl-stage" style="border-color:rgba(198,241,53,0.15)">
+        <div class="erl-head" onclick="toggleERL(this)">
+          <span class="erl-num">03</span>
+          <div><div class="erl-label c-lime">L — Lucro</div><div class="erl-sub">Converter o calor acumulado em diagnósticos, propostas e contratos.</div></div>
+          <span class="erl-chev">▼</span>
+        </div>
+        <div class="erl-body">
+          <div class="erl-inner">
+            <p class="erl-desc">O ICP está quente. Já entende a dor. Já te conhece. Agora precisa de um próximo passo de baixo risco que abra a conversa comercial.</p>
+            <ul class="list">
+              <li><strong>Diagnóstico de Posicionamento</strong> — entrada de baixo risco, alto valor percebido. "Analise como sua empresa aparece para o mercado vs. como poderia aparecer"</li>
+              <li><strong>Webinário com oferta</strong> — conteúdo educativo + CTA para diagnóstico ou sessão estratégica</li>
+              <li><strong>Sequência de e-mail/WhatsApp</strong> — para base aquecida em momentos de lançamento</li>
+              <li><strong>Benchmarking personalizado</strong> — "O que WEG, Siemens e ABB fazem que você pode replicar no seu porte"</li>
+            </ul>
+            <div class="hl hl-lime" style="margin-top:14px"><strong>Gatilho de compra:</strong> Abordar quando o sócio mencionou que "perdeu um contrato grande para um concorrente mais barato" — esse é o momento de janela aberta. Use o conteúdo como ponto de contato.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       05 BASE DE CONTEÚDOS
+  ════════════════════════════════════════ -->
+  <section class="section" id="base">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>05 — Base de Conteúdos</div>
+      <h2 class="section-title">Conteúdos para o ICP Industrial</h2>
+      <p class="section-desc">Temas, títulos e hooks mapeados pelas dores reais do decisor. Organizados por pilar estratégico.</p>
+    </div>
+
+    <!-- PILAR 1: PRECISA -->
+    <div class="content-base-card open" style="border-color:rgba(198,241,53,0.2)">
+      <div class="cb-header" onclick="toggleCB(this)">
+        <div class="cb-left">
+          <span class="cb-num">PILAR 01</span>
+          <span class="cb-title c-lime">PRECISA — Conscientização da Dor</span>
+        </div>
+        <div class="cb-right">
+          <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">EQV: Precisa</span>
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Entrada</span>
+          <span class="cb-chev">▼</span>
+        </div>
+      </div>
+      <div class="cb-body">
+        <p style="font-size:0.8rem;color:var(--muted2);margin-bottom:14px">Conteúdos que fazem o decisor industrial entender que o problema dele não é técnico — é estratégico. Nomeiam a dor com precisão cirúrgica.</p>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Por que empresas técnicas excelentes perdem para concorrentes mediocres</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">O decisor já sente essa dor mas nunca viu ela nomeada assim. Esse título é um espelho — ele se reconhece imediatamente. Explica que o problema não é técnico, é posicionamento.</div>
+          <div class="ci-hook"><strong>Hook</strong>Você perdeu um contrato para uma empresa que você sabe que entrega menos. Não foi preço. Foi posicionamento. E isso tem solução.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Artigo longo + cortes Reels</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Dor: <span>Guerra de preço</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Você cresce em volume mas não em margem? Esse é o sintoma de uma empresa sem posicionamento</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Atinge diretamente a dor do ticket travado. O sócio reconhece o padrão: mais trabalho, mesma margem. Posiciona o problema como estrutural, não conjuntural.</div>
+          <div class="ci-hook"><strong>Hook</strong>Se a sua empresa fatura mais todo ano mas a margem não melhora — o problema não é operacional. É estratégico.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Carrossel + Post curto LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Dor: <span>Ticket travado</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">A bomba-relógio silenciosa de toda empresa industrial: o relacionamento que está no técnico, não na empresa</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Toca na urgência oculta mais sensível: "e se meu melhor técnico me deixar e levar os clientes junto?". Gera ansiedade produtiva — o sócio sente que precisa agir agora.</div>
+          <div class="ci-hook"><strong>Hook</strong>Se o seu melhor vendedor técnico sair amanhã, quantos clientes vão junto com ele? Se a resposta te assustou, você tem um problema de autoridade institucional.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Vídeo longo YouTube + Artigo LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Dor: <span>Urgência oculta</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Indicação é sintoma, não estratégia: por que depender dela trava o crescimento de empresas industriais</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Questiona uma crença profunda do ICP — que indicação é o melhor canal. Não ataca, educa. Mostra que indicação sem estrutura cria ciclos de instabilidade.</div>
+          <div class="ci-hook"><strong>Hook</strong>Indicação é o melhor elogio que um cliente pode fazer. Mas se ela é o seu único canal de vendas, você não tem uma estratégia comercial — você tem uma reza.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Post LinkedIn + Carrossel</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Dor: <span>Dependência de indicação</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILAR 2: CONSEGUE -->
+    <div class="content-base-card" style="border-color:rgba(107,63,240,0.2)">
+      <div class="cb-header" onclick="toggleCB(this)">
+        <div class="cb-left">
+          <span class="cb-num">PILAR 02</span>
+          <span class="cb-title c-purple">CONSEGUE — Quebra de Crença</span>
+        </div>
+        <div class="cb-right">
+          <span class="tag" style="color:var(--purple2);background:rgba(107,63,240,0.1)">EQV: Consegue</span>
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Relacionamento</span>
+          <span class="cb-chev">▼</span>
+        </div>
+      </div>
+      <div class="cb-body">
+        <p style="font-size:0.8rem;color:var(--muted2);margin-bottom:14px">Conteúdos que mostram que é possível cobrar mais, dominar mercado e ter estrutura — mesmo sendo uma empresa de médio porte no interior do Brasil.</p>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Como uma empresa de R$3M de faturamento construiu autoridade de mercado sem virar WEG</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Case real (ou estrutura de case) que mostra resultado concreto para empresa do tamanho do ICP. O decisor não se compara com WEG — mas se vê nessa empresa de R$3M.</div>
+          <div class="ci-hook"><strong>Hook</strong>Você não precisa ter o orçamento da WEG para dominar o seu nicho. Você só precisa ser a referência dentro do seu ecossistema.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Vídeo YouTube + Artigo LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Dor: <span>Acredita que só grande pode ter autoridade</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">3 empresas industriais que saíram da guerra de preço — e o que elas fizeram diferente</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Formato listicle com casos concretos. O ICP industrial é racional — ele quer ver prova antes de crer. Casos concretos reduzem ceticismo sobre o ROI de posicionamento.</div>
+          <div class="ci-hook"><strong>Hook</strong>3 empresas de engenharia que estavam perdendo contratos por preço. O que elas fizeram nos 6 meses seguintes mudou completamente o perfil dos clientes que fecham com elas.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Carrossel LinkedIn + Reels</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Dor: <span>Ceticismo sobre posicionamento</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">O que a WEG constrói que você pode replicar no seu tamanho (sem o orçamento deles)</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Benchmarking com referência do setor. O decisor respeita WEG, Siemens e ABB. Mostrar o paralelo — "o que eles fazem que você pode fazer" — é a ponte entre a aspiração e a realidade.</div>
+          <div class="ci-hook"><strong>Hook</strong>A WEG não domina o mercado porque tem o melhor produto. Ela domina porque construiu autoridade e narrativa ao longo do tempo. Aqui está o que você pode replicar.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Artigo LinkedIn + Vídeo YouTube</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Dor: <span>"Só grandes empresas têm isso"</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILAR 3: ESCOLHE VOCÊ -->
+    <div class="content-base-card" style="border-color:rgba(198,241,53,0.15)">
+      <div class="cb-header" onclick="toggleCB(this)">
+        <div class="cb-left">
+          <span class="cb-num">PILAR 03</span>
+          <span class="cb-title c-lime">ESCOLHE VOCÊ — Autoridade Beemöte</span>
+        </div>
+        <div class="cb-right">
+          <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">EQV: Escolhe</span>
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Relacionamento</span>
+          <span class="cb-chev">▼</span>
+        </div>
+      </div>
+      <div class="cb-body">
+        <p style="font-size:0.8rem;color:var(--muted2);margin-bottom:14px">Conteúdos que mostram por que a Beemöte — e não uma agência genérica — é a escolha certa para empresas industriais técnicas.</p>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Por que consultoria de marca genérica não funciona para empresa industrial (e o que funciona)</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Endereça diretamente a objeção "já contratei consultoria e não funcionou". Valida a experiência ruim anterior e posiciona a Beemöte como diferente — método, não diagnóstico.</div>
+          <div class="ci-hook"><strong>Hook</strong>Se você já contratou consultoria e recebeu uma apresentação bonita com zero resultado comercial — você não foi enganado. Você contratou a ferramenta errada para o problema certo.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Artigo LinkedIn + Vídeo YouTube</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Objeção: <span>"Já tentei, não funcionou"</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">O Método D.O.M.I.N.A.R.: como construímos marcas industriais que dominam território</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Apresenta o método com clareza. O ICP industrial gosta de processo e estrutura — mostrar que existe um método dá confiança. Cada letra pode virar um conteúdo separado.</div>
+          <div class="ci-hook"><strong>Hook</strong>Marca dominante não é resultado de sorte ou de budget alto. É resultado de método. Aqui está o que construímos para cada cliente industrial.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Série de 7 posts + Vídeo completo</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento → Lucro</span></span>
+            <span class="ci-meta-item">Alavancagem: <span>Cada letra D.O.M.I.N.A.R. = 1 conteúdo</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Bastidores: como é o processo de transformação de uma empresa industrial com a Beemöte</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Conteúdo de bastidores humaniza a marca e reduz o risco percebido. Mostra o processo, as sessões, a metodologia em ação — sem revelar segredos, criando desejo de fazer parte.</div>
+          <div class="ci-hook"><strong>Hook</strong>Essa é a primeira sessão com um novo cliente: uma empresa de sistemas hidráulicos em Joinville que estava perdendo margem há 3 anos. O que aconteceu nas 8 semanas seguintes.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Reels narrativo + Post LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Pilar: <span>Autoridade + Prova</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILAR 4: CONFIA -->
+    <div class="content-base-card" style="border-color:rgba(107,63,240,0.15)">
+      <div class="cb-header" onclick="toggleCB(this)">
+        <div class="cb-left">
+          <span class="cb-num">PILAR 04</span>
+          <span class="cb-title c-purple">CONFIA — Prova Social & Relacionamento</span>
+        </div>
+        <div class="cb-right">
+          <span class="tag" style="color:var(--purple2);background:rgba(107,63,240,0.1)">EQV: Confia</span>
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Rel → Lucro</span>
+          <span class="cb-chev">▼</span>
+        </div>
+      </div>
+      <div class="cb-body">
+        <p style="font-size:0.8rem;color:var(--muted2);margin-bottom:14px">Conteúdos que constroem confiança ao longo do tempo — consistência, transparência, resultados verificáveis. O ICP industrial compra por confiança.</p>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Resultado 90 dias: o que mudou para a [empresa] depois de estruturar o posicionamento</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Case estruturado em formato de resultado mensurável. O ICP é racional — quer números. "Antes: perdia 6 em 10 propostas por preço. Depois: taxa de fechamento subiu 40%."</div>
+          <div class="ci-hook"><strong>Hook</strong>90 dias atrás, essa empresa perdia propostas técnicas para concorrentes mais baratos toda semana. Hoje, o decisor dela me mandou uma mensagem dizendo que fechou o maior contrato da história da empresa.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Vídeo + Artigo LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Lucro</span></span>
+            <span class="ci-meta-item">Tipo: <span>Prova social mensurável</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">O erro estratégico que empresas industriais cometem depois de crescer (e como evitar)</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Conteúdo educativo puro — sem venda explícita. Constrói autoridade ao mostrar que a Beemöte entende as armadilhas do crescimento industrial profundamente.</div>
+          <div class="ci-hook"><strong>Hook</strong>A maioria das empresas industriais comete esse erro exatamente quando mais crescem. E é o crescimento que esconde o problema — até que ele explode.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Carrossel LinkedIn + Reels</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento</span></span>
+            <span class="ci-meta-item">Tipo: <span>Educativo puro / autoridade</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Conversa com [nome]: engenheiro que virou empresário e entendeu que o maior problema não era técnico</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#60A5FA;background:rgba(96,165,250,0.1)">YouTube</span>
+            </div>
+          </div>
+          <div class="ci-desc">Entrevista com cliente ou parceiro do setor. O ICP se identifica com o protagonista — "esse cara tem o mesmo perfil que eu". Humaniza e valida ao mesmo tempo.</div>
+          <div class="ci-hook"><strong>Hook</strong>Ele passou 18 anos construindo uma das melhores empresas de automação do Sul do Brasil. E só descobriu o que estava travando o crescimento quando parou de olhar para a engenharia e começou a olhar para o mercado.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Vídeo longo YouTube + Cortes</span></span>
+            <span class="ci-meta-item">Funil: <span>Relacionamento → Lucro</span></span>
+            <span class="ci-meta-item">Tipo: <span>Entrevista / depoimento</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PILAR 5: PROVOCADOR -->
+    <div class="content-base-card" style="border-color:rgba(198,241,53,0.1)">
+      <div class="cb-header" onclick="toggleCB(this)">
+        <div class="cb-left">
+          <span class="cb-num">PILAR 05</span>
+          <span class="cb-title">PROVOCAÇÃO — Conteúdo de Interrupção</span>
+        </div>
+        <div class="cb-right">
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Virais</span>
+          <span class="tag" style="color:var(--muted2);background:var(--bg3)">Entrada</span>
+          <span class="cb-chev">▼</span>
+        </div>
+      </div>
+      <div class="cb-body">
+        <p style="font-size:0.8rem;color:var(--muted2);margin-bottom:14px">Conteúdos provocadores que quebram o padrão do feed e geram alcance orgânico. Questiona verdades do mercado industrial sem ser ofensivo.</p>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">"Nosso produto fala por si mesmo" é a frase que mais trava empresas industriais no Brasil</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Ataca uma crença quase universal no ICP. Vai gerar tanto engajamento de quem concorda quanto de quem discorda — e ambos são wins. Alta chance de viralização no nicho.</div>
+          <div class="ci-hook"><strong>Hook</strong>"Nosso produto fala por si mesmo." Já ouvi essa frase de empresas excelentes que perderam mercado para concorrentes mediocres que sabiam se comunicar.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Post LinkedIn + Reels</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Tipo: <span>Provocador / opinativo</span></span>
+          </div>
+        </div>
+
+        <div class="content-item">
+          <div class="ci-top">
+            <div class="ci-title">Isso é coisa de marketing e não funciona para industrial — e por que essa frase custa caro quem a diz</div>
+            <div class="ci-tags">
+              <span class="tag" style="color:var(--lime);background:rgba(198,241,53,0.1)">LinkedIn</span>
+              <span class="tag" style="color:#F472B6;background:rgba(244,114,182,0.1)">Reels</span>
+            </div>
+          </div>
+          <div class="ci-desc">Endereça a objeção mais comum do ICP — de frente. Transforma a barreira de decisão em pauta de conteúdo. Quem pensa assim vai comentar, quem concorda vai salvar.</div>
+          <div class="ci-hook"><strong>Hook</strong>Toda semana alguém me diz: "isso é coisa de marketing, não funciona para o industrial". Geralmente são donos de empresas excelentes que perdem para concorrentes com posicionamento melhor.</div>
+          <div class="ci-meta">
+            <span class="ci-meta-item">Formato: <span>Vídeo curto + Post LinkedIn</span></span>
+            <span class="ci-meta-item">Funil: <span>Entrada</span></span>
+            <span class="ci-meta-item">Tipo: <span>Anti-objeção / viralização</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       06 GUIA DE ROTEIRO
+  ════════════════════════════════════════ -->
+  <section class="section" id="roteiro">
+    <div class="section-header">
+      <div class="section-eyebrow c-purple"><span class="ey-line" style="background:var(--purple2)"></span>06 — Roteiro</div>
+      <h2 class="section-title">Hook, Estrutura & Storytelling</h2>
+      <p class="section-desc">A estrutura que transforma conteúdo técnico em conteúdo que o engenheiro-empreendedor para para ler.</p>
+    </div>
+
+    <div class="g2" style="margin-bottom:20px;align-items:start">
+      <div>
+        <div style="margin-bottom:12px"><span style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem">🎣 Hook para o ICP Industrial</span><p style="font-size:0.78rem;color:var(--muted2);margin-top:4px">O decisor passa pelo LinkedIn em 2 minutos entre reuniões. O hook é o que decide se ele para ou não.</p></div>
+        <div class="hb">
+          <label class="hb-label">Escreva ou teste seu hook</label>
+          <textarea class="hb-input" rows="3" placeholder="Ex: Você perdeu um contrato para uma empresa que entrega menos. Não foi preço. Foi posicionamento."></textarea>
+          <label class="hb-label">Templates validados para o nicho industrial B2B</label>
+          <div class="hb-templates">
+            <div class="hb-tpl" onclick="setHook(this)">Você perdeu [situação] sem saber que o problema era...</div>
+            <div class="hb-tpl" onclick="setHook(this)">A frase que mais custa às empresas de [setor]...</div>
+            <div class="hb-tpl" onclick="setHook(this)">[Número] anos construindo a melhor empresa de [setor] — e só então percebi...</div>
+            <div class="hb-tpl" onclick="setHook(this)">Faturamento estagnado não é problema de mercado. É problema de...</div>
+            <div class="hb-tpl" onclick="setHook(this)">Se o seu melhor técnico saísse amanhã, quantos clientes iriam junto?</div>
+            <div class="hb-tpl" onclick="setHook(this)">Concorrente mais barato ganhou o contrato. O que você não viu foi...</div>
+          </div>
+        </div>
+        <div class="hl hl-lime"><strong>Para o ICP Industrial:</strong> Use números concretos, setores específicos e situações reconhecíveis. "Empresa de automação no Sul" performa melhor que "empresa B2B". Especificidade = identificação.</div>
+      </div>
+      <div>
+        <div style="margin-bottom:12px"><span style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem">📋 Estrutura Problema → Solução</span></div>
+        <div class="rp">
+          <div class="rp-bar">
+            <div class="rp-dot" style="background:var(--lime)"></div>
+            <div class="rp-dot" style="background:#F59E0B"></div>
+            <div class="rp-dot" style="background:var(--purple2)"></div>
+            <span style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);margin-left:8px">roteiro_beemote.txt</span>
+          </div>
+          <div class="rp-body">
+            <div class="rp-block" style="background:rgba(198,241,53,0.08);border:1px solid rgba(198,241,53,0.2)">
+              <div class="rp-blabel c-lime">1 — Hook (3 segundos)</div>
+              <div class="rp-btext">Nomeia a dor com precisão. O sócio se reconhece imediatamente. Cria tensão que exige resolução.</div>
+            </div>
+            <div class="rp-block" style="background:var(--bg3);border:1px solid var(--border)">
+              <div class="rp-blabel" style="color:var(--muted2)">2 — Problema nomeado</div>
+              <div class="rp-btext">Descreve a situação em detalhes que só quem vive entende. Valida a dor. Mostra que você conhece o contexto industrial.</div>
+            </div>
+            <div class="rp-block" style="background:var(--bg3);border:1px solid var(--border)">
+              <div class="rp-blabel" style="color:var(--muted2)">3 — Causa raiz</div>
+              <div class="rp-btext">Revela que o problema não é técnico — é estratégico. Essa inversão de perspectiva é o momento "aha" do conteúdo.</div>
+            </div>
+            <div class="rp-block" style="background:rgba(107,63,240,0.08);border:1px solid rgba(107,63,240,0.2)">
+              <div class="rp-blabel c-purple">4 — Solução + método</div>
+              <div class="rp-btext">Entrega valor concreto. Para o ICP racional, isso precisa ser estruturado, não vago. Passos, frameworks, exemplos reais.</div>
+            </div>
+            <div class="rp-block" style="background:rgba(198,241,53,0.06);border:1px solid rgba(198,241,53,0.15)">
+              <div class="rp-blabel c-lime">5 — CTA de baixo risco</div>
+              <div class="rp-btext">Diagnóstico gratuito, newsletter, comentário. O ICP industrial não clica em "compre agora" — ele aceita uma conversa.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JORNADA HEROI APLICADA AO ICP -->
+    <div class="dv"></div>
+    <div style="margin-bottom:16px"><span style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem">⚔️ Jornada do Herói — Aplicada ao ICP Industrial</span><p style="font-size:0.78rem;color:var(--muted2);margin-top:4px">O sócio-fundador é o herói. A Beemöte é o mentor. Use em vídeos longos, páginas de vendas e webinários.</p></div>
+    <div class="hj">
+      <div class="hj-step"><div class="hj-num" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">01</div><div class="hj-content"><div class="hj-title">O Chamado</div><div class="hj-desc">O empreendedor tem uma empresa técnica excelente, mas algo está errado. O faturamento trava. Ele perde contratos. Trabalha demais para crescer pouco.</div><div class="hj-ex">Ex: "Fundei minha empresa de painéis elétricos há 12 anos. Entregamos o melhor produto do Sul. E continuamos perdendo para quem cobra menos."</div></div></div>
+      <div class="hj-step"><div class="hj-num">02</div><div class="hj-content"><div class="hj-title">A Recusa</div><div class="hj-desc">Resistência: "isso é coisa de marketing", "não tenho tempo agora", "já tentei e não funcionou". O ego técnico impede de ver o problema estratégico.</div><div class="hj-ex">Ex: Conteúdo que valida a recusa e suaviza — "faz sentido desconfiar, você já foi decepcionado antes."</div></div></div>
+      <div class="hj-step"><div class="hj-num" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">03</div><div class="hj-content"><div class="hj-title">O Mentor (Beemöte)</div><div class="hj-desc">A Beemöte surge como guia — não como salvadora. Mostra o método, apresenta o caminho, reduz o risco percebido com prova e estrutura.</div><div class="hj-ex">Ex: Diagnóstico gratuito, webinário, case similar. Primeiros passos concretos que constroem confiança.</div></div></div>
+      <div class="hj-step"><div class="hj-num">04</div><div class="hj-content"><div class="hj-title">Os Desafios</div><div class="hj-desc">O processo de transformação: mudar narrativa, reestruturar oferta, construir presença. Resistências internas do time. Mudanças que incomodam antes de funcionar.</div><div class="hj-ex">Ex: Conteúdo de bastidores — "o que ninguém te conta sobre reestruturar o posicionamento de uma empresa industrial."</div></div></div>
+      <div class="hj-step"><div class="hj-num" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">05</div><div class="hj-content"><div class="hj-title">A Conquista</div><div class="hj-desc">Primeiro contrato fechado sem guerra de preço. Taxa de propostas aceitas sobe. O mercado começa a reconhecer a empresa como referência.</div><div class="hj-ex">Ex: Case "90 dias depois" com métricas concretas: propostas enviadas x fechadas, ticket médio, margem por projeto.</div></div></div>
+      <div class="hj-step"><div class="hj-num" style="color:var(--purple2);border-color:rgba(107,63,240,0.3)">06</div><div class="hj-content"><div class="hj-title">O Retorno</div><div class="hj-desc">A empresa domina o nicho. O sócio não é mais o único vendedor. Novos clientes chegam já sabendo o que querem. A empresa virou referência no seu ecossistema.</div><div class="hj-ex">Ex: "A sua empresa está prestes a inaugurar um novo patamar." — Tagline Beemöte em ação.</div></div></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       07 PLANNER SEMANAL
+  ════════════════════════════════════════ -->
+  <section class="section" id="planner">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>07 — Planner</div>
+      <h2 class="section-title">Planejamento Semanal</h2>
+      <p class="section-desc">Grade padrão para LinkedIn principal + Instagram e YouTube como suporte. Adaptada para o ritmo do B2B industrial.</p>
+    </div>
+
+    <div class="week" style="margin-bottom:20px">
+      <div class="day-col"><div class="day-head">Segunda</div><div class="day-body">
+        <div class="day-item" style="border-left-color:var(--lime)"><div class="di-type" style="color:var(--lime)">LinkedIn</div><div class="di-name">Post — Dor nomeada</div><div class="di-ch">Pilar PRECISA</div></div>
+      </div></div>
+      <div class="day-col"><div class="day-head">Terça</div><div class="day-body">
+        <div class="day-item" style="border-left-color:var(--purple2)"><div class="di-type" style="color:var(--purple2)">Instagram</div><div class="di-name">Reels provocador</div><div class="di-ch">Corte LinkedIn</div></div>
+      </div></div>
+      <div class="day-col"><div class="day-head">Quarta</div><div class="day-body">
+        <div class="day-item" style="border-left-color:var(--lime)"><div class="di-type" style="color:var(--lime)">LinkedIn</div><div class="di-name">Carrossel técnico</div><div class="di-ch">Pilar CONSEGUE</div></div>
+        <div class="day-item" style="border-left-color:var(--purple2)"><div class="di-type" style="color:var(--purple2)">YouTube</div><div class="di-name">Vídeo longo</div><div class="di-ch">1x por quinzena</div></div>
+      </div></div>
+      <div class="day-col"><div class="day-head">Quinta</div><div class="day-body">
+        <div class="day-item" style="border-left-color:var(--lime)"><div class="di-type" style="color:var(--lime)">Newsletter</div><div class="di-name">Derivado do vídeo</div><div class="di-ch">Base de contatos</div></div>
+      </div></div>
+      <div class="day-col"><div class="day-head">Sexta</div><div class="day-body">
+        <div class="day-item" style="border-left-color:var(--lime)"><div class="di-type" style="color:var(--lime)">LinkedIn</div><div class="di-name">Autoridade / Case</div><div class="di-ch">Pilar CONFIA</div></div>
+        <div class="day-item" style="border-left-color:var(--purple2)"><div class="di-type" style="color:var(--purple2)">Instagram</div><div class="di-name">Reels bastidor</div><div class="di-ch">Pilar ESCOLHE</div></div>
+      </div></div>
+    </div>
+
+    <div style="margin-bottom:14px"><span style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem">Processo Mensal de Planejamento</span></div>
+    <div class="tl" style="margin-bottom:24px">
+      <div class="tl-step"><div class="tl-dot" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">01</div><div class="tl-content"><div class="tl-title">Defina o Farol do Mês</div><div class="tl-body">Qual transformação do ICP você vai comunicar esse mês? Ex: "Empresas industriais que saem da guerra de preço". Todos os conteúdos apontam para esse destino.</div></div></div>
+      <div class="tl-step"><div class="tl-dot">02</div><div class="tl-content"><div class="tl-title">Mapeie os 4 Pilares EQV</div><div class="tl-body">Distribua conteúdos entre Precisa, Consegue, Escolhe Você e Confia. Garanta que o mês contempla todos os pilares — sem focar só em conscientização ou só em autoridade.</div></div></div>
+      <div class="tl-step"><div class="tl-dot" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">03</div><div class="tl-content"><div class="tl-title">Pesquise o que Funciona</div><div class="tl-body">LinkedIn: filtre posts do setor industrial com mais engajamento. YouTube: busque em inglês por "industrial B2B positioning". Modele o que já viralizou no nicho.</div></div></div>
+      <div class="tl-step"><div class="tl-dot">04</div><div class="tl-content"><div class="tl-title">Crie a Peça Principal</div><div class="tl-body">Vídeo YouTube ou Live — a peça mais densa do mês. Ela alimenta: cortes para Reels, artigo para LinkedIn, newsletter, carrossel. Um vídeo = 3 semanas de conteúdo derivado.</div></div></div>
+      <div class="tl-step"><div class="tl-dot" style="color:var(--lime);border-color:rgba(198,241,53,0.3)">05</div><div class="tl-content"><div class="tl-title">Escreva Roteiros em Bloco</div><div class="tl-body">Reserve 1 dia para escrever todos os roteiros do mês. Grave em bloco na sequência. Para LinkedIn, escreva 4–5 posts de uma vez. Use IA para rascunho — refine com voz e contexto industrial real.</div></div></div>
+      <div class="tl-step"><div class="tl-dot">06</div><div class="tl-content"><div class="tl-title">Execute e Meça</div><div class="tl-body">Acompanhe CTR (LinkedIn: taxa de cliques no post) e Watch Time (YouTube/Reels: retenção). Mude apenas 1 fator por vez nos testes. O que funcionou → repita e itere.</div></div></div>
+    </div>
+
+    <div style="margin-bottom:10px"><span style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted)">Checklist Semanal de Publicação</span></div>
+    <div class="checklist">
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Hook nomeia o ICP industrial com especificidade</strong><span>Setor, região, tamanho de empresa ou cargo do decisor</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Conteúdo tem CTA de baixo risco</strong><span>Diagnóstico, comentário, newsletter — não "fale conosco" direto</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Peça principal já tem derivados planejados</strong><span>Cortes, carrossel, newsletter criados na mesma sessão de trabalho</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Pilar do conteúdo está claro</strong><span>Precisa / Consegue / Escolhe Você / Confia</span></div></div>
+      <div class="check-item" onclick="toggleCheck(this)"><div class="cbox"></div><div class="ctext"><strong>Tom de voz adequado ao canal</strong><span>LinkedIn: mais formal e direto. Reels: mais humano e provocador. YouTube: técnico e aprofundado</span></div></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       08 FATORES VIRAIS
+  ════════════════════════════════════════ -->
+  <section class="section" id="virais">
+    <div class="section-header">
+      <div class="section-eyebrow c-purple"><span class="ey-line" style="background:var(--purple2)"></span>08 — Virais</div>
+      <h2 class="section-title">Os 6 Fatores Virais</h2>
+      <p class="section-desc">Quando um conteúdo não performa, troque apenas <strong>um</strong> fator por vez. Método científico aplicado ao conteúdo.</p>
+    </div>
+    <div class="vgrid" style="margin-bottom:16px">
+      <div class="vitem"><div class="vnum">1</div><div class="vlabel c-lime">Assunto</div><div class="vtip">O tema ressoa com a dor ativa do ICP? "Guerra de preço" e "crescimento travado" têm demanda constante no industrial B2B.</div></div>
+      <div class="vitem"><div class="vnum">2</div><div class="vlabel c-purple">Título / Headline</div><div class="vtip">No LinkedIn, as primeiras 2 linhas são o hook. No YouTube, título + thumb são o CTR. Gaste 80% do tempo aqui. Teste pelo menos 3 variações.</div></div>
+      <div class="vitem"><div class="vnum">3</div><div class="vlabel c-lime">Gancho (Hook)</div><div class="vtip">Os primeiros 3 segundos. Para o decisor industrial cético, o hook precisa nomear a dor com precisão — sem jargão de marketing.</div></div>
+      <div class="vitem"><div class="vnum">4</div><div class="vlabel c-purple">Formato</div><div class="vtip">Carrossel performa melhor em LinkedIn educativo. Reels para awareness. YouTube para decisores que querem aprofundar. O mesmo tema em formatos diferentes = resultados diferentes.</div></div>
+      <div class="vitem"><div class="vnum">5</div><div class="vlabel c-lime">Plataforma / Horário</div><div class="vtip">LinkedIn: terça a quinta, 18h–20h (decisor em deslocamento). Instagram/Reels: qualquer horário. YouTube: sem preferência de horário — o algoritmo distribui por relevância.</div></div>
+      <div class="vitem"><div class="vnum">6</div><div class="vlabel">Roteiro</div><div class="vtip">Conteúdo com estrutura clara (problema → causa → solução) retém mais. O ICP industrial é racional — ele permanece quando o raciocínio é coerente e progressivo.</div></div>
+    </div>
+    <div class="hl hl-lime"><strong>Jogo Estatístico B2B:</strong> No nicho industrial B2B, o volume de criadores é menor — portanto, o limiar para viralizar dentro do ecossistema é mais baixo. Postar consistentemente com qualidade já coloca a Beemöte no topo de visibilidade do segmento no Brasil.</div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       09 KPIs
+  ════════════════════════════════════════ -->
+  <section class="section" id="kpis">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>09 — KPIs</div>
+      <h2 class="section-title">As Métricas que Importam</h2>
+      <p class="section-desc">Para o B2B industrial, métricas de vaidade não convertem. Foque no que leva ao diagnóstico agendado.</p>
+    </div>
+    <div class="kgrid" style="margin-bottom:16px">
+      <div class="kcard" style="border-color:rgba(198,241,53,0.2)">
+        <div class="klabel c-lime">KPI 01 — TOPO</div>
+        <div class="ktitle">CTR — Taxa de Cliques</div>
+        <div class="kbody">Quantas pessoas clicam ao ver seu post/thumb. Se o CTR é baixo, o conteúdo não passa da vitrine — não importa o que está dentro.</div>
+        <div class="ktips">
+          <div class="ktip" style="border-left-color:var(--lime)">LinkedIn: taxa de expansão do post (clica em "ver mais")</div>
+          <div class="ktip" style="border-left-color:var(--lime)">YouTube: meta de CTR acima de 4–6% nos primeiros dias</div>
+          <div class="ktip" style="border-left-color:var(--lime)">Teste pelo menos 2 thumbnails por vídeo YouTube</div>
+          <div class="ktip" style="border-left-color:var(--lime)">Headline LinkedIn: testar com e sem dado numérico</div>
+        </div>
+      </div>
+      <div class="kcard" style="border-color:rgba(107,63,240,0.25)">
+        <div class="klabel c-purple">KPI 02 — MEIO</div>
+        <div class="ktitle">Watch Time / Retenção</div>
+        <div class="kbody">Quanto tempo ficam no conteúdo. O algoritmo distribui quem retém. Retenção alta = conteúdo relevante = mais distribuição orgânica.</div>
+        <div class="ktips">
+          <div class="ktip" style="border-left-color:var(--purple2)">Reels: meta de 80%+ de retenção nos primeiros 3s</div>
+          <div class="ktip" style="border-left-color:var(--purple2)">YouTube: meta de 40%+ de watch time no vídeo completo</div>
+          <div class="ktip" style="border-left-color:var(--purple2)">Use loops abertos: "vou te mostrar no final o que eles fizeram"</div>
+          <div class="ktip" style="border-left-color:var(--purple2)">Corte o que não adiciona valor — ICP industrial não tem paciência</div>
+        </div>
+      </div>
+    </div>
+    <div class="kgrid">
+      <div class="kcard" style="border-color:rgba(198,241,53,0.15)">
+        <div class="klabel c-lime">KPI 03 — FUNDO</div>
+        <div class="ktitle">Leads Qualificados Gerados</div>
+        <div class="kbody">Número de diagnósticos agendados, formulários preenchidos ou conversas comerciais iniciadas por mês via conteúdo.</div>
+        <div class="ktips">
+          <div class="ktip" style="border-left-color:var(--lime)">Meta: 3–5 diagnósticos agendados por mês (início)</div>
+          <div class="ktip" style="border-left-color:var(--lime)">Rastreie a origem: qual conteúdo gerou a conversa?</div>
+          <div class="ktip" style="border-left-color:var(--lime)">Qualificação: faturamento acima de R$100K/mês?</div>
+        </div>
+      </div>
+      <div class="kcard" style="border-color:rgba(107,63,240,0.15)">
+        <div class="klabel c-purple">KPI 04 — MARCA</div>
+        <div class="ktitle">Autoridade Percebida</div>
+        <div class="kbody">Qualitativo: o ICP menciona a Beemöte como referência? Recebe convites para falar em eventos do setor? O nome circula espontaneamente?</div>
+        <div class="ktips">
+          <div class="ktip" style="border-left-color:var(--purple2)">Proxies: seguidores do ICP na base, comentários de decisores</div>
+          <div class="ktip" style="border-left-color:var(--purple2)">Convites para palestras ou menções em grupos do setor</div>
+          <div class="ktip" style="border-left-color:var(--purple2)">Leads que chegam já citando um conteúdo específico</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       10 OBJEÇÕES
+  ════════════════════════════════════════ -->
+  <section class="section" id="objecoes">
+    <div class="section-header">
+      <div class="section-eyebrow c-purple"><span class="ey-line" style="background:var(--purple2)"></span>10 — Objeções</div>
+      <h2 class="section-title">Objeções do ICP & Respostas</h2>
+      <p class="section-desc">As barreiras mais comuns do decisor industrial — com as respostas que funcionam. Use como base para conteúdo e para o comercial.</p>
+    </div>
+
+    <div class="obj-item open">
+      <div class="obj-head" onclick="toggleObj(this)">
+        <div class="obj-q">"Isso é coisa de marketing — não funciona para o industrial."</div>
+        <span class="obj-chev">▼</span>
+      </div>
+      <div class="obj-body">
+        <strong>Resposta:</strong> "Concordo que marketing genérico não funciona. O que fazemos é diferente — é estruturação estratégica de posicionamento técnico. A WEG não domina o mercado porque tem o melhor produto — ela domina porque construiu autoridade e narrativa ao longo do tempo. O que fazemos é exatamente isso no seu escopo e tamanho."<br><br>
+        <strong>Conteúdo derivado:</strong> "Por que marketing genérico não funciona para o industrial — e o que funciona de verdade."
+      </div>
+    </div>
+
+    <div class="obj-item">
+      <div class="obj-head" onclick="toggleObj(this)">
+        <div class="obj-q">"Não tenho tempo para isso agora — estamos em um momento operacional intenso."</div>
+        <span class="obj-chev">▼</span>
+      </div>
+      <div class="obj-body">
+        <strong>Resposta:</strong> "Entendo — e exatamente por isso esse é o momento certo. Quando a operação aperta, é sinal de que o modelo comercial precisa mudar. Não de que você precisa trabalhar mais. O que fazemos não é mais uma tarefa para você: é tirar o peso da operação comercial do seu colo."<br><br>
+        <strong>Conteúdo derivado:</strong> "O paradoxo do empresário industrial: quando mais precisa de mudança, menos acha que tem tempo para ela."
+      </div>
+    </div>
+
+    <div class="obj-item">
+      <div class="obj-head" onclick="toggleObj(this)">
+        <div class="obj-q">"Já contratei consultoria antes e não funcionou."</div>
+        <span class="obj-chev">▼</span>
+      </div>
+      <div class="obj-body">
+        <strong>Resposta:</strong> "Isso é comum — e válido. A maioria das consultorias entrega diagnóstico, não execução. O Método Beemöte é estruturado em resultado concreto: posicionamento aplicado, oferta reestruturada, processo comercial funcional. Antes de avançarmos, posso te mostrar exatamente o que muda na prática — e você decide se faz sentido."<br><br>
+        <strong>Conteúdo derivado:</strong> "Por que consultoria de posicionamento falha — e o que a nossa abordagem faz diferente."
+      </div>
+    </div>
+
+    <div class="obj-item">
+      <div class="obj-head" onclick="toggleObj(this)">
+        <div class="obj-q">"Preço alto demais para o que entregam."</div>
+        <span class="obj-chev">▼</span>
+      </div>
+      <div class="obj-body">
+        <strong>Resposta:</strong> "Entendo a percepção. Quando não há clareza do retorno esperado, qualquer valor parece custo. Por isso trabalhamos com resultado esperado definido antes de fechar: quantos contratos a mais, qual aumento de ticket médio, em qual prazo. O investimento precisa ser enquadrado como decisão estratégica, não operacional."<br><br>
+        <strong>Conteúdo derivado:</strong> "Como calcular o ROI de posicionamento para empresa industrial — antes de contratar qualquer coisa."
+      </div>
+    </div>
+
+    <div class="obj-item">
+      <div class="obj-head" onclick="toggleObj(this)">
+        <div class="obj-q">"Eu conheço meu mercado melhor do que qualquer consultor."</div>
+        <span class="obj-chev">▼</span>
+      </div>
+      <div class="obj-body">
+        <strong>Resposta:</strong> "Com certeza — e esse é exatamente o ativo que usamos. Você tem o conhecimento técnico mais profundo do mercado. O que trazemos é a perspectiva estratégica de fora: como o mercado enxerga sua empresa, não como você enxerga. São perspectivas complementares, não concorrentes."<br><br>
+        <strong>Conteúdo derivado:</strong> "O que o seu cliente vê quando chega na sua empresa — e o que você não consegue ver de dentro."
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="dv" style="margin-top:36px"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;padding-top:6px;flex-wrap:wrap;gap:8px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.85rem"><span style="color:var(--white)">bee</span><span style="color:var(--lime)">möte</span></span>
+        <span style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted)">Grandeza em cada movimento</span>
+      </div>
+      <span style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted)">Framework de Criação de Conteúdo · Equipe Interna · v2.0 · B2B Industrial</span>
+    </div>
+  </section>
+
+
+  <!-- ARQUITETURA IFRAME MODAL -->
+  <div id="arquitetura-overlay" style="display:none;position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,0.9);backdrop-filter:blur(8px);flex-direction:column;">
+    <div style="height:100vh;display:flex;flex-direction:column;">
+      <!-- Topbar do modal -->
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:48px;background:var(--bg2);border-bottom:1px solid var(--border);flex-shrink:0;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.82rem;"><span style="color:var(--white)">bee</span><span style="color:var(--lime)">möte</span></span>
+          <span style="color:var(--border2);">/</span>
+          <span style="font-family:'DM Mono',monospace;font-size:0.62rem;color:var(--muted2);letter-spacing:0.06em;">Arquitetura de Domínio Industrial</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);letter-spacing:0.08em;">Thierre Lemos · v1.0</span>
+          <button onclick="closeArquitetura()" style="width:32px;height:32px;border-radius:50%;border:1px solid var(--border2);background:var(--bg3);color:var(--white);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:border-color 0.15s;line-height:1;" onmouseover="this.style.borderColor='var(--lime)'" onmouseout="this.style.borderColor='var(--border2)'">✕</button>
+        </div>
+      </div>
+      <!-- iframe com a página de arquitetura -->
+      <iframe id="arquitetura-frame" src="" style="flex:1;width:100%;border:none;background:#0a0a0a;" title="Arquitetura de Domínio Industrial"></iframe>
+    </div>
+  </div>
+
+  <!-- MÉTODOS MODAL OVERLAY -->
+  <div id="metodos-overlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:1000;overflow-y:auto;backdrop-filter:blur(6px);">
+    <div style="min-height:100vh;padding:24px 24px 60px;display:flex;flex-direction:column;align-items:center;">
+      <!-- Header do Modal -->
+      <div style="width:100%;max-width:1100px;display:flex;align-items:center;justify-content:space-between;margin-bottom:32px;padding-top:8px;">
+        <div>
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--lime);margin-bottom:6px">Beemöte · Documento Interno</div>
+          <h2 style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.8rem;letter-spacing:-0.02em;line-height:1.1">Arquitetura de <span style="color:var(--lime)">Domínio Industrial</span></h2>
+          <p style="color:var(--muted2);font-size:0.82rem;margin-top:6px">Estrutura completa dos 4 métodos · DOM · BLUEPRINT · ECOSYSTEM · SOBERANO</p>
+        </div>
+        <button onclick="closeMetodos()" style="width:38px;height:38px;border-radius:50%;border:1px solid var(--border2);background:var(--bg2);color:var(--white);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:border-color 0.15s;" onmouseover="this.style.borderColor='var(--lime)'" onmouseout="this.style.borderColor='var(--border2)'">✕</button>
+      </div>
+
+      <!-- VISÃO GERAL: ESCADA ESTRATÉGICA -->
+      <div style="width:100%;max-width:1100px;background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:24px;margin-bottom:24px;">
+        <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:16px">Visão Geral — Jornada do Cliente</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:16px;">
+          <div style="padding:16px 18px;border-right:1px solid var(--border);background:rgba(37,99,235,0.12);">
+            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:#60A5FA;margin-bottom:3px">DOM</div>
+            <div style="font-size:0.72rem;color:var(--muted2);margin-bottom:8px">Mercado Livre</div>
+            <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:#60A5FA">R$ 3k – R$ 8k</div>
+          </div>
+          <div style="padding:16px 18px;border-right:1px solid var(--border);background:rgba(107,63,240,0.12);">
+            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--purple2);margin-bottom:3px">BLUEPRINT</div>
+            <div style="font-size:0.72rem;color:var(--muted2);margin-bottom:8px">Posicionamento</div>
+            <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:var(--purple2)">R$ 8k – R$ 20k</div>
+          </div>
+          <div style="padding:16px 18px;border-right:1px solid var(--border);background:rgba(34,197,94,0.08);">
+            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:#4ADE80;margin-bottom:3px">ECOSYSTEM</div>
+            <div style="font-size:0.72rem;color:var(--muted2);margin-bottom:8px">Autoridade</div>
+            <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:#4ADE80">R$ 12k – R$ 25k</div>
+          </div>
+          <div style="padding:16px 18px;background:rgba(198,241,53,0.1);">
+            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--lime);margin-bottom:3px">SOBERANO</div>
+            <div style="font-size:0.72rem;color:var(--muted2);margin-bottom:8px">Domínio Total</div>
+            <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:var(--lime)">R$ 20k – R$ 50k</div>
+          </div>
+        </div>
+        <div style="font-size:0.78rem;color:var(--muted2);line-height:1.6">
+          <strong style="color:var(--white)">Jornada B2B Industrial:</strong> BLUEPRINT → Posicionamento e marca → ECOSYSTEM → Autoridade e canais → SOBERANO → Domínio total. O DOM é produto paralelo com ICP próprio (e-commerce / Mercado Livre) e pode funcionar como canal de geração de caixa e entrada para o ecossistema B2B.
+        </div>
+      </div>
+
+      <!-- TABS DOS MÉTODOS -->
+      <div style="width:100%;max-width:1100px;display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;">
+        <button class="mtab active" onclick="setMetodo('dom')" id="tab-dom" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:8px 20px;border-radius:5px;border:1px solid #3B82F6;cursor:pointer;background:#3B82F6;color:#fff;font-weight:600;transition:all 0.15s;">DOM</button>
+        <button class="mtab" onclick="setMetodo('blueprint')" id="tab-blueprint" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:8px 20px;border-radius:5px;border:1px solid var(--border2);cursor:pointer;background:transparent;color:var(--muted2);transition:all 0.15s;">BLUEPRINT</button>
+        <button class="mtab" onclick="setMetodo('ecosystem')" id="tab-ecosystem" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:8px 20px;border-radius:5px;border:1px solid var(--border2);cursor:pointer;background:transparent;color:var(--muted2);transition:all 0.15s;">ECOSYSTEM</button>
+        <button class="mtab" onclick="setMetodo('soberano')" id="tab-soberano" style="font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:8px 20px;border-radius:5px;border:1px solid var(--border2);cursor:pointer;background:transparent;color:var(--muted2);transition:all 0.15s;">SOBERANO</button>
+      </div>
+
+      <!-- ====== DOM ====== -->
+      <div id="metodo-dom" style="width:100%;max-width:1100px;display:block;">
+        <!-- Cabeçalho -->
+        <div style="background:linear-gradient(135deg,rgba(37,99,235,0.15),rgba(37,99,235,0.04));border:1px solid rgba(59,130,246,0.3);border-radius:8px;padding:24px 28px;margin-bottom:16px;">
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+            <div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:#60A5FA;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px">Método 01</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:#60A5FA;line-height:1.1;margin-bottom:4px">DOM</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;color:var(--white);margin-bottom:8px">Desbloqueio e Clareza</div>
+              <div style="font-size:0.8rem;color:var(--muted2);max-width:520px;line-height:1.6">Saia do achismo e domine sua operação no Mercado Livre. ICP com produto real e potencial de venda online, mas sem domínio do canal — brigando por preço sem entender por que está perdendo.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Investimento</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:#60A5FA">R$ 3.000 – R$ 8.000</div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted2);margin-top:4px">4 a 6 semanas · 3 sessões</div>
+              <div style="margin-top:8px;padding:5px 10px;background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.25);border-radius:4px;font-family:'DM Mono',monospace;font-size:0.6rem;color:#60A5FA">ICP: e-commerce / revendas ML</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
+          <!-- Dores -->
+          <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">Dores que ativa</div>
+            <ul class="list">
+              <li>Anúncios genéricos sem visibilidade no canal</li>
+              <li>Margem corroída sem perceber</li>
+              <li>Conta "ativa" mas sem domínio real do ML</li>
+              <li>Palavras-chave mal exploradas</li>
+              <li>Precificação no achismo — sem análise de dados</li>
+            </ul>
+          </div>
+          <!-- Ganhos -->
+          <div style="background:var(--bg2);border:1px solid rgba(59,130,246,0.2);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:#60A5FA;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">O que o cliente ganha</div>
+            <ul class="list">
+              <li>Diagnóstico claro do estado atual da conta ML</li>
+              <li>Mapa de oportunidades de margem e visibilidade</li>
+              <li>Posicionamento estratégico dentro do canal</li>
+              <li><strong>ROI rápido</strong> — resultados visíveis em 30 a 60 dias</li>
+              <li>Base para escalar com inteligência</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Entregáveis DOM -->
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:14px;">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--border);background:rgba(59,130,246,0.06);">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:#60A5FA">Entregáveis & Resultados Mensuráveis</div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="background:var(--bg3);">
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);width:32px">#</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">Entregável</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">O que é na prática</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:#60A5FA;border-bottom:1px solid var(--border);">Resultado mensurável</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">01</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Diagnóstico de Conta ML</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Auditoria completa: saúde da conta, anúncios, reputação, posicionamento atual vs. concorrentes</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#60A5FA;">Mapa de ruídos e oportunidades documentado</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(59,130,246,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">02</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Estratégia de Palavras-chave</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Pesquisa e mapeamento de termos com maior volume e conversão para os produtos da empresa</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#60A5FA;">Aumento de visibilidade orgânica em 30 dias</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">03</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Reestruturação de Anúncios</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Reescrita de títulos, descrições, fotos e atributos com base em dados do canal</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#60A5FA;">Anúncio competitivo e indexado corretamente</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(59,130,246,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">04</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Precificação Estratégica</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Análise de margem real por produto + posicionamento de preço vs. concorrência</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#60A5FA;">Margem protegida sem sair do Buy Box</td>
+                </tr>
+                <tr>
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">05</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Plano de Escala ML</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Roadmap de 90 dias com prioridades de ação, métricas de acompanhamento e próximos passos</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#60A5FA;">Direção clara para crescimento no canal</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Execução DOM -->
+        <div style="background:var(--bg2);border:1px solid rgba(59,130,246,0.2);border-radius:6px;padding:20px;margin-bottom:14px;">
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:#60A5FA;margin-bottom:14px">⚙️ Execução do Método</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px;">
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Duração</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">4 a 6 semanas</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Sessões</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">3 × 60–90 min</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Participantes</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">Resp. da conta + sócio</div>
+            </div>
+          </div>
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px">Material prévio necessário</div>
+          <ul class="list" style="margin-bottom:14px;">
+            <li>Acesso à conta Mercado Livre</li>
+            <li>Histórico de vendas dos últimos 3 meses</li>
+            <li>Lista de produtos prioritários</li>
+          </ul>
+          <div style="padding:12px 16px;background:rgba(59,130,246,0.08);border:1px solid rgba(59,130,246,0.2);border-radius:5px;font-size:0.78rem;color:var(--muted2);">
+            <strong style="color:#60A5FA">Critério de graduação →</strong> Cliente tem conta ML otimizada com resultado de margem ou visibilidade comprovado e interesse em construir marca além do canal. Abre conversa para BLUEPRINT.
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== BLUEPRINT ====== -->
+      <div id="metodo-blueprint" style="width:100%;max-width:1100px;display:none;">
+        <div style="background:linear-gradient(135deg,rgba(107,63,240,0.15),rgba(107,63,240,0.04));border:1px solid rgba(107,63,240,0.35);border-radius:8px;padding:24px 28px;margin-bottom:16px;">
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+            <div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--purple2);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px">Método 02 · Entrada B2B Industrial</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:var(--purple2);line-height:1.1;margin-bottom:4px">BLUEPRINT</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;color:var(--white);margin-bottom:8px">Coerência e Reposicionamento</div>
+              <div style="font-size:0.8rem;color:var(--muted2);max-width:520px;line-height:1.6">Marca não é estética. É coerência estratégica. Para empresas técnicas com time competente, clientes satisfeitos e crescimento por indicação — que competem por preço porque o mercado não enxerga o diferencial.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Investimento</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--purple2)">R$ 8.000 – R$ 20.000</div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted2);margin-top:4px">8 a 12 semanas · 6–8 sessões</div>
+              <div style="margin-top:8px;padding:5px 10px;background:rgba(107,63,240,0.1);border:1px solid rgba(107,63,240,0.3);border-radius:4px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--purple2)">ICP: B2B Industrial técnico</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
+          <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">Dores que ativa</div>
+            <ul class="list">
+              <li>Perde contrato para concorrente mais barato</li>
+              <li>Marca confusa ou genérica no mercado</li>
+              <li>Marketing fala uma coisa, vendas outra</li>
+              <li>Empresa parece menor do que realmente é</li>
+              <li>Cliente compara proposta só pela planilha de preço</li>
+            </ul>
+          </div>
+          <div style="background:var(--bg2);border:1px solid rgba(107,63,240,0.25);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--purple2);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">O que o cliente ganha</div>
+            <ul class="list">
+              <li>Posicionamento claro e diferenciado no nicho</li>
+              <li>Oferta estruturada que justifica o preço praticado</li>
+              <li>Narrativa que o time usa — não só o sócio</li>
+              <li>Empresa percebida como referência técnica</li>
+              <li><strong>Sair da guerra de preço em até 90 dias</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:14px;">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--border);background:rgba(107,63,240,0.06);">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:var(--purple2)">Entregáveis & Resultados Mensuráveis</div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="background:var(--bg3);">
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);width:32px">#</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">Entregável</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">O que é na prática</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--purple2);border-bottom:1px solid var(--border);">Resultado mensurável</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">01</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Clareza Estratégica</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Diagnóstico: situação atual, 3 gargalos prioritários, destino estratégico e premissas do programa</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--purple2);">Ponto de partida e destino alinhados e documentados</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(107,63,240,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">02</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Canvas de Posicionamento</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Segmento-alvo, diferencial técnico defensável e declaração de posicionamento em 1 frase</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--purple2);">Sair da guerra de preço em até 90 dias</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">03</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Reestruturação de Oferta</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Mapa de oferta em 3 camadas (entrada, core, premium) com nome, escopo e faixa de preço</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--purple2);">+15% a +30% de margem em até 6 meses</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(107,63,240,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">04</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Narrativa Comercial</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Antes → transformação → depois em linguagem de resultado; argumentário de preço; textos-base de proposta</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--purple2);">Time sustenta preço sem depender do sócio</td>
+                </tr>
+                <tr>
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">05</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Template de Proposta</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Proposta comercial padronizada que qualquer pessoa do time envia — sem construir do zero a cada negociação</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--purple2);">Proposta enviada em até 24h com qualidade consistente</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid rgba(107,63,240,0.2);border-radius:6px;padding:20px;">
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:var(--purple2);margin-bottom:14px">⚙️ Execução do Método</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px;">
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Duração</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">8 a 12 semanas</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Sessões</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">6–8 × 90 min (calls)</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Participantes</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">Sócio-fundador obrigatório</div>
+            </div>
+          </div>
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px">Material prévio necessário</div>
+          <ul class="list" style="margin-bottom:14px;">
+            <li>Últimas 3 propostas enviadas ao mercado</li>
+            <li>Faturamento dos últimos 6 meses</li>
+            <li>Lista dos 5 maiores clientes (com ticket e segmento)</li>
+          </ul>
+          <div style="padding:12px 16px;background:rgba(107,63,240,0.08);border:1px solid rgba(107,63,240,0.2);border-radius:5px;font-size:0.78rem;color:var(--muted2);">
+            <strong style="color:var(--purple2)">Critério de graduação →</strong> Posicionamento documentado e validado pelo mercado (1 a 2 vendas bem-sucedidas usando a nova narrativa). Oferta estruturada em uso real nas propostas. Abre conversa para ECOSYSTEM.
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== ECOSYSTEM ====== -->
+      <div id="metodo-ecosystem" style="width:100%;max-width:1100px;display:none;">
+        <div style="background:linear-gradient(135deg,rgba(34,197,94,0.12),rgba(34,197,94,0.03));border:1px solid rgba(74,222,128,0.3);border-radius:8px;padding:24px 28px;margin-bottom:16px;">
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+            <div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:#4ADE80;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px">Método 03 · Consolidação B2B Industrial</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:#4ADE80;line-height:1.1;margin-bottom:4px">ECOSYSTEM</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;color:var(--white);margin-bottom:8px">Autoridade e Expansão</div>
+              <div style="font-size:0.8rem;color:var(--muted2);max-width:520px;line-height:1.6">Quem depende de um canal nunca domina o mercado. Para empresas com posicionamento definido que ainda dependem de indicação — e querem pipeline previsível sem colocar o sócio no centro de tudo.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Investimento</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:#4ADE80">R$ 12.000 – R$ 25.000</div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted2);margin-top:4px">10 a 16 semanas · 8–10 sessões</div>
+              <div style="margin-top:8px;padding:5px 10px;background:rgba(74,222,128,0.08);border:1px solid rgba(74,222,128,0.25);border-radius:4px;font-family:'DM Mono',monospace;font-size:0.6rem;color:#4ADE80">Pré-req: BLUEPRINT ou posicionamento definido</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
+          <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">Dores que ativa</div>
+            <ul class="list">
+              <li>Dependência total de indicação para crescer</li>
+              <li>Pipeline instável e imprevisível mês a mês</li>
+              <li>Autoridade fraca frente a concorrentes maiores</li>
+              <li>Comunicação irregular sem estratégia de canais</li>
+              <li>LTV baixo — cliente compra um projeto e some</li>
+            </ul>
+          </div>
+          <div style="background:var(--bg2);border:1px solid rgba(74,222,128,0.2);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:#4ADE80;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">O que o cliente ganha</div>
+            <ul class="list">
+              <li>Autoridade técnica reconhecida pelo mercado</li>
+              <li>Pipeline com 2 a 3 canais ativos além da indicação</li>
+              <li>Processo de prospecção que o time executa sozinho</li>
+              <li>Ecossistema de produtos que aumenta LTV</li>
+              <li><strong>Previsibilidade comercial em até 120 dias</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:14px;">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--border);background:rgba(74,222,128,0.04);">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:#4ADE80">Entregáveis & Resultados Mensuráveis</div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="background:var(--bg3);">
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);width:32px">#</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">Entregável</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">O que é na prática</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:#4ADE80;border-bottom:1px solid var(--border);">Resultado mensurável</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">01</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Plano de Autoridade</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Inventário de ativos existentes + 3 pilares de conteúdo técnico + cadência realista de execução</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#4ADE80;">Reconhecimento antes da proposta — ciclo de venda mais curto</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(74,222,128,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">02</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Mapa de Canais B2B</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Canais atuais com % de dependência + 2 a 3 canais para desenvolver (LinkedIn, feiras, associações, prospecção ativa)</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#4ADE80;">Redução de dependência de indicação em 120 dias</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">03</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Processo de Prospecção</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Roteiro de 5 passos que qualquer pessoa do time executa + lista de prospects qualificados + cadência de abordagem</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#4ADE80;">Pipeline ativo sem depender do sócio</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(74,222,128,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">04</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Pipeline e Métricas</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Estrutura de acompanhamento (4 estágios) com métricas de conversão e meta de oportunidades abertas por mês</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#4ADE80;">Faturamento previsível com 90 dias de antecedência</td>
+                </tr>
+                <tr>
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">05</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Ecossistema de Produtos</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Mapa em 3 camadas (entrada, core, premium) + jornada do cliente + 1 a 2 oportunidades de recorrência identificadas</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:#4ADE80;">2x a 3x mais valor por cliente em 24 meses</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid rgba(74,222,128,0.2);border-radius:6px;padding:20px;">
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:#4ADE80;margin-bottom:14px">⚙️ Execução do Método</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px;">
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Duração</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">10 a 16 semanas</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Sessões</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">8–10 × 90 min + quinzenal</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Participantes</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">Sócio + resp. comercial</div>
+            </div>
+          </div>
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px">Pré-requisito recomendado</div>
+          <ul class="list" style="margin-bottom:14px;">
+            <li>Ter passado pelo BLUEPRINT ou ter posicionamento minimamente definido</li>
+            <li>Sócio + responsável comercial disponíveis para as sessões</li>
+          </ul>
+          <div style="padding:12px 16px;background:rgba(74,222,128,0.06);border:1px solid rgba(74,222,128,0.2);border-radius:5px;font-size:0.78rem;color:var(--muted2);">
+            <strong style="color:#4ADE80">Critério de graduação →</strong> Pipeline ativo com pelo menos 2 canais funcionando. Time executando prospecção sem o sócio no centro. Interesse em acompanhamento próximo, automação e treinamento de liderança. Abre conversa para SOBERANO.
+          </div>
+        </div>
+      </div>
+
+      <!-- ====== SOBERANO ====== -->
+      <div id="metodo-soberano" style="width:100%;max-width:1100px;display:none;">
+        <div style="background:linear-gradient(135deg,rgba(198,241,53,0.12),rgba(198,241,53,0.03));border:1px solid rgba(198,241,53,0.3);border-radius:8px;padding:24px 28px;margin-bottom:16px;">
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+            <div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--lime);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px">Método 04 · Mentoria Premium</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.5rem;color:var(--lime);line-height:1.1;margin-bottom:4px">SOBERANO</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.95rem;color:var(--white);margin-bottom:8px">Governo Total</div>
+              <div style="font-size:0.8rem;color:var(--muted2);max-width:520px;line-height:1.6">Negócios comuns crescem. Negócios soberanos dominam. Para empresários com empresa estruturada e ambição de ser referência absoluta no nicho — que querem um parceiro estratégico de alto nível, não uma consultoria pontual.</div>
+            </div>
+            <div style="text-align:right;flex-shrink:0;">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;margin-bottom:4px">Investimento</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:var(--lime)">R$ 20.000 – R$ 50.000</div>
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted2);margin-top:4px">6 a 12 meses · sessão semanal</div>
+              <div style="margin-top:8px;padding:5px 10px;background:rgba(198,241,53,0.08);border:1px solid rgba(198,241,53,0.25);border-radius:4px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--lime)">Pré-req: BLUEPRINT e/ou ECOSYSTEM</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
+          <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">Dores que ativa</div>
+            <ul class="list">
+              <li>Operação ainda depende do sócio para funcionar</li>
+              <li>Liderança com dificuldade de comunicar valor com autoridade</li>
+              <li>Time comercial sem processo claro ou playbook</li>
+              <li>Ferramentas desconectadas — CRM, pipeline, comunicação</li>
+              <li>Crescimento existe, mas sem governança real</li>
+            </ul>
+          </div>
+          <div style="background:var(--bg2);border:1px solid rgba(198,241,53,0.2);border-radius:6px;padding:18px;">
+            <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--lime);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px">O que o cliente ganha</div>
+            <ul class="list">
+              <li>Operação comercial que funciona sem o sócio no centro</li>
+              <li>Liderança que comunica valor com autoridade e clareza</li>
+              <li>Time com playbook e processo comercial documentado</li>
+              <li>Ferramentas implementadas e integradas (CRM, pipeline)</li>
+              <li><strong>Posição de domínio reconhecida no nicho</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:14px;">
+          <div style="padding:14px 18px;border-bottom:1px solid var(--border);background:rgba(198,241,53,0.05);">
+            <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:var(--lime)">Entregáveis & Resultados Mensuráveis</div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="background:var(--bg3);">
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);width:32px">#</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">Entregável</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);">O que é na prática</th>
+                  <th style="padding:10px 16px;text-align:left;font-family:'DM Mono',monospace;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--lime);border-bottom:1px solid var(--border);">Resultado mensurável</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">01</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Acompanhamento Semanal</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Sessão semanal de 60 min com Thierre: revisão de métricas, decisões estratégicas, desbloqueio de gargalos</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Velocidade de decisão e execução 3× mais rápida</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(198,241,53,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">02</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Playbook Comercial</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Manual completo do processo comercial: ICP, qualificação, proposta, negociação, fechamento e follow-up</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Time vende sem depender do sócio para cada etapa</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">03</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Treinamento do Time Comercial</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Capacitação prática: pitch, objeções, leitura de dor, apresentação de proposta e fechamento consultivo</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Time fecha negócios com autonomia e consistência</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);background:rgba(198,241,53,0.02);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">04</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Implementação de Ferramentas</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Setup e configuração de CRM, pipeline visual e automações básicas adaptadas ao processo comercial</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Visibilidade total do funil e previsibilidade de receita</td>
+                </tr>
+                <tr style="border-bottom:1px solid var(--border);">
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">05</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Narrativa Soberana</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Pitch estratégico do empresário + manifesto da empresa + posicionamento público como líder do nicho</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Empresário reconhecido como referência antes de abrir a boca</td>
+                </tr>
+                <tr>
+                  <td style="padding:12px 16px;font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);">06</td>
+                  <td style="padding:12px 16px;font-size:0.8rem;font-weight:600;color:var(--white);">Agentes de IA <span style="font-size:0.68rem;color:var(--muted2);font-weight:400">(opcional)</span></td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--muted2);">Identificação e implementação de 2 a 3 agentes de IA para automação de tarefas repetitivas no comercial e operação</td>
+                  <td style="padding:12px 16px;font-size:0.78rem;color:var(--lime);">Redução de tempo em tarefas manuais e escalabilidade</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid rgba(198,241,53,0.2);border-radius:6px;padding:20px;">
+          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:var(--lime);margin-bottom:14px">⚙️ Execução do Método</div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px;">
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Duração</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">6 a 12 meses</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Sessões</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">Semanais 60 min</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Acesso direto</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">WhatsApp Thierre</div>
+            </div>
+            <div style="background:var(--bg3);border-radius:5px;padding:12px 14px;border:1px solid var(--border);">
+              <div style="font-family:'DM Mono',monospace;font-size:0.58rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:5px">Relatório</div>
+              <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:0.9rem;color:var(--white)">Mensal de progresso</div>
+            </div>
+          </div>
+          <div style="font-family:'DM Mono',monospace;font-size:0.6rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:8px">Pré-requisito e processo de entrada</div>
+          <ul class="list" style="margin-bottom:0;">
+            <li>Ter passado por BLUEPRINT e/ou ECOSYSTEM, ou avaliação de entrada pelo Thierre</li>
+            <li>Empresa com R$ 500k a R$ 2M/mês e time em funcionamento</li>
+            <li>Relatório mensal de progresso com métricas de resultado por entregável</li>
+            <li>Sessões temáticas mensais de implementação de 120 min além do semanal</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       11 ARQUITETURA DE ENTREGAS (sidebar item mantido)
+  ════════════════════════════════════════ -->
+  <section class="section" id="arquitetura">
+    <div class="section-header">
+      <div class="section-eyebrow c-lime"><span class="ey-line" style="background:var(--lime)"></span>11 — Arquitetura de Entregas</div>
+      <h2 class="section-title">Os 4 Métodos Beemöte</h2>
+      <p class="section-desc">Clique no botão <strong style="color:var(--lime)">⚡ Métodos</strong> no topo da página para abrir a arquitetura completa de domínio industrial com todos os entregáveis, resultados e execução de cada método.</p>
+    </div>
+    <!-- CARDS RESUMO DOS 4 MÉTODOS -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px;">
+      <div onclick="openMetodos('dom')" style="background:var(--bg2);border:1px solid rgba(59,130,246,0.3);border-radius:6px;padding:18px;cursor:pointer;transition:border-color 0.15s;" onmouseover="this.style.borderColor='#3B82F6'" onmouseout="this.style.borderColor='rgba(59,130,246,0.3)'">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:#60A5FA;margin-bottom:4px">DOM</div>
+        <div style="font-size:0.75rem;color:var(--muted2);margin-bottom:10px">Mercado Livre · 4–6 sem.</div>
+        <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:#60A5FA;margin-bottom:8px">R$ 3k – R$ 8k</div>
+        <div style="font-size:0.72rem;color:var(--muted2)">Diagnóstico ML, palavras-chave, anúncios, precificação, plano de escala.</div>
+      </div>
+      <div onclick="openMetodos('blueprint')" style="background:var(--bg2);border:1px solid rgba(107,63,240,0.3);border-radius:6px;padding:18px;cursor:pointer;transition:border-color 0.15s;" onmouseover="this.style.borderColor='var(--purple2)'" onmouseout="this.style.borderColor='rgba(107,63,240,0.3)'">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--purple2);margin-bottom:4px">BLUEPRINT</div>
+        <div style="font-size:0.75rem;color:var(--muted2);margin-bottom:10px">Posicionamento · 8–12 sem.</div>
+        <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:var(--purple2);margin-bottom:8px">R$ 8k – R$ 20k</div>
+        <div style="font-size:0.72rem;color:var(--muted2);">Clareza estratégica, canvas, oferta, narrativa comercial, template proposta.</div>
+      </div>
+      <div onclick="openMetodos('ecosystem')" style="background:var(--bg2);border:1px solid rgba(74,222,128,0.25);border-radius:6px;padding:18px;cursor:pointer;transition:border-color 0.15s;" onmouseover="this.style.borderColor='#4ADE80'" onmouseout="this.style.borderColor='rgba(74,222,128,0.25)'">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:#4ADE80;margin-bottom:4px">ECOSYSTEM</div>
+        <div style="font-size:0.75rem;color:var(--muted2);margin-bottom:10px">Autoridade · 10–16 sem.</div>
+        <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:#4ADE80;margin-bottom:8px">R$ 12k – R$ 25k</div>
+        <div style="font-size:0.72rem;color:var(--muted2);">Plano de autoridade, canais B2B, prospecção, pipeline, ecossistema de produtos.</div>
+      </div>
+      <div onclick="openMetodos('soberano')" style="background:var(--bg2);border:1px solid rgba(198,241,53,0.25);border-radius:6px;padding:18px;cursor:pointer;transition:border-color 0.15s;" onmouseover="this.style.borderColor='var(--lime)'" onmouseout="this.style.borderColor='rgba(198,241,53,0.25)'">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--lime);margin-bottom:4px">SOBERANO</div>
+        <div style="font-size:0.75rem;color:var(--muted2);margin-bottom:10px">Domínio Total · 6–12 meses</div>
+        <div style="font-family:'DM Mono',monospace;font-size:0.62rem;color:var(--lime);margin-bottom:8px">R$ 20k – R$ 50k</div>
+        <div style="font-size:0.72rem;color:var(--muted2);">Acompanhamento semanal, playbook, treinamento, CRM, narrativa soberana, IA.</div>
+      </div>
+    </div>
+    <div style="padding:14px 18px;background:var(--bg2);border:1px solid rgba(198,241,53,0.15);border-radius:6px;font-size:0.8rem;color:var(--muted2);">
+      <strong style="color:var(--white)">Jornada do cliente B2B Industrial:</strong> BLUEPRINT → Posicionamento e marca → ECOSYSTEM → Autoridade e canais → SOBERANO → Domínio total. Clique em qualquer card acima para abrir os detalhes completos do método.
+    </div>
+  </section>
+
+</main>
+</div>
+
+
+<!-- Lógica — edite js/framework.js para mudar comportamento -->
+<script src="js/framework.js"></script>
+
+</body>
+</html>

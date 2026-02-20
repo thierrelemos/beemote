@@ -1,0 +1,19 @@
+# ═══════════════════════════════════════════════════════════
+# beemöte · netlify.toml
+# Configurações do Netlify: redirecionamentos e Identity
+# ═══════════════════════════════════════════════════════════
+
+[build]
+  publish = "."       # pasta raiz do site
+
+# Redireciona /admin para o painel CMS
+[[redirects]]
+  from = "/admin"
+  to   = "/admin/index.html"
+  status = 200
+
+# Garante que o site.json nunca fique em cache
+[[headers]]
+  for = "/site.json"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>beemöte · Sistema de Acompanhamento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="screen active" id="login-screen">
+  <div class="login-wrap">
+    <div class="login-logo">bee<span>möte</span></div>
+    <div class="login-tagline">Sistema de Acompanhamento · v2.0</div>
+    <div class="login-card">
+      <div class="login-title">Acesse sua conta</div>
+      <div class="login-sub">Entre com suas credenciais para continuar.</div>
+      <div class="field">
+        <label>E-mail</label>
+        <input type="email" id="login-email" placeholder="seu@email.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <label>Senha</label>
+        <input type="password" id="login-pass" placeholder="••••••••" autocomplete="current-password"
+               onkeydown="if(event.key==='Enter') doLogin()">
+      </div>
+      <button class="btn-primary" onclick="doLogin()">Entrar</button>
+      <div class="login-err" id="login-err">E-mail ou senha incorretos.</div>
+    </div>
+  </div>
+</div>
+
+<!-- APP -->
+<div class="screen" id="app-screen">
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <div class="s-logo">bee<span>möte</span></div>
+      <div class="s-user">
+        <div class="s-avatar" id="s-avatar"></div>
+        <div>
+          <div class="s-name" id="s-name"></div>
+          <div class="s-role" id="s-role"></div>
+        </div>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="sidebar-nav"></nav>
+    <div class="sidebar-bottom">
+      <button class="btn-logout" onclick="doLogout()">↪ Sair</button>
+    </div>
+  </aside>
+  <div class="main-area">
+    <div class="topbar">
+      <div class="tb-left">
+        <span class="tb-title" id="tb-title">Dashboard</span>
+        <span class="tb-badge" id="tb-badge"></span>
+      </div>
+      <div class="tb-right">
+        <div class="sheets-status" onclick="syncFromSheets(false)" title="Sincronizar com Google Sheets">
+          <div class="sheets-dot" id="sheets-dot" style="background:var(--muted)"></div>
+          <span id="sheets-label">Google Sheets</span>
+          <span style="font-size:0.65rem;color:var(--muted);margin-left:2px">↻</span>
+        </div>
+      </div>
+    </div>
+    <div class="page-body" id="page-body"></div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <div class="toast-dot" id="toast-dot"></div>
+  <span id="toast-msg"></span>
+</div>
+
+<!-- SCRIPTS (ordem importa) -->
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script>
+  // Inicialização: carrega site.json antes de mostrar qualquer coisa
+  loadConfig().then(() => {
+    // Aplicar textos estáticos da tela de login
+    const T = CFG.textos;
+    const M = CFG.marca;
+    document.title = M.nome + ' · Sistema de Acompanhamento';
+    document.querySelector('.login-logo').innerHTML = M.nome.replace('ö','<span>ö</span>').replace('ø','<span>ø</span>');
+    document.querySelector('.login-title').textContent = T.login_titulo;
+    document.querySelector('.login-sub').textContent   = T.login_sub;
+    document.getElementById('login-err').textContent   = T.login_erro;
+    document.querySelector('.btn-primary').textContent  = T.btn_entrar;
+    document.querySelector('.btn-logout').textContent   = T.btn_sair;
+    document.querySelectorAll('.s-logo').forEach(el => {
+      el.innerHTML = M.nome.replace('ö','<span>ö</span>').replace('ø','<span>ø</span>');
+    });
+  });
+</script>
+
+</body>
+</html>

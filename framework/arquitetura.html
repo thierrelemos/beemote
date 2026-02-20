@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beemote — Arquitetura de Domínio Industrial</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <!-- Estilos — edite css/arquitetura.css para mudar visual -->
+  <link rel="stylesheet" href="css/arquitetura.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">beemöte</div>
+  <ul class="nav-links">
+    <li><a href="#">Início</a></li>
+    <li><a href="#">ICP</a></li>
+    <li><a href="#">Sobre</a></li>
+    <li><button class="btn-metodos nav-links" onclick="openOverlay()">Métodos</button></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-label">Beemote · Versão 1.0</p>
+  <h1>Arquitetura de<br><em>Domínio Industrial</em></h1>
+  <p class="hero-sub">Engenharia estratégica para empresas técnicas B2B que querem parar de competir por preço e começar a dominar seu nicho.</p>
+  <div class="method-strip">
+    <div class="method-chip chip-dom">DOM <span>Mercado Livre</span></div>
+    <div class="method-chip chip-bp">BLUEPRINT <span>Posicionamento</span></div>
+    <div class="method-chip chip-eco">ECOSYSTEM <span>Autoridade</span></div>
+    <div class="method-chip chip-sov">SOBERANO <span>Domínio Total</span></div>
+  </div>
+</section>
+
+<footer>
+  <p>Thierre Lemos · Documento Interno — Versão 1.0</p>
+  <p style="color:#444">beemöte © 2025</p>
+</footer>
+
+<!-- OVERLAY -->
+<div class="overlay" id="methodsOverlay">
+  <div class="overlay-bg" onclick="closeOverlay()"></div>
+  <div class="overlay-panel">
+    <div class="overlay-header">
+      <span class="overlay-title">Métodos Beemote</span>
+      <div class="overlay-tabs">
+        <button class="tab-btn active" onclick="switchTab('architecture', this)">Arquitetura</button>
+        <button class="tab-btn" onclick="switchTab('execution', this)">Execução</button>
+      </div>
+      <button class="close-btn" onclick="closeOverlay()">✕</button>
+    </div>
+
+    <!-- ARCHITECTURE TAB -->
+    <div class="tab-content active" id="tab-architecture">
+      <div class="arch-intro">
+        <h2>Estrutura Completa dos 4 Métodos</h2>
+        <p>Quatro métodos. Dois ICPs. Uma jornada de domínio. Cada método tem papel, público e resultado distintos — e se conectam em uma escada estratégica onde o cliente avança naturalmente conforme evolui.</p>
+      </div>
+
+      <div class="journey-line">
+        <div class="journey-step">
+          <div class="j-box j-bp">BLUEPRINT</div>
+          <div class="j-arrow"></div>
+        </div>
+        <div class="journey-step">
+          <div class="j-box j-eco">ECOSYSTEM</div>
+          <div class="j-arrow"></div>
+        </div>
+        <div class="journey-step">
+          <div class="j-box j-sov">SOBERANO</div>
+        </div>
+        <div style="margin-left:40px;font-size:12px;color:#555;align-self:center">
+          + DOM (canal paralelo · e-commerce)
+        </div>
+      </div>
+
+      <div class="methods-grid">
+
+        <!-- DOM -->
+        <div class="method-card card-dom">
+          <div class="card-header">
+            <p class="card-tag">Canal Paralelo · E-commerce</p>
+            <h3 class="card-name">DOM™</h3>
+            <p class="card-subtitle">Desbloqueio e Clareza — Mercado Livre</p>
+            <div class="card-meta">
+              <div class="meta-item"><strong>4–6 sem</strong>Duração</div>
+              <div class="meta-item"><strong>3 sessões</strong>Diagnóstico</div>
+              <div class="meta-item"><strong>6 entregáveis</strong>Documentos</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="section-label">Perfil do Cliente</p>
+            <p style="font-size:13px;color:#aaa;margin-bottom:20px">Negócios com produto real e potencial de venda online, mas que ainda não dominam o canal ML. Podem estar começando, com conta parada ou vendendo sem estratégia.</p>
+
+            <p class="section-label">Entregáveis</p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="del-num">D1</span>
+                <div class="del-content">
+                  <strong>Diagnóstico Estratégico da Operação™</strong>
+                  <span>Raio-x completo da conta ML + plano priorizado de ação</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">D2</span>
+                <div class="del-content">
+                  <strong>Planilha de Custos e Precificação Lucrativa™</strong>
+                  <span>Custos reais + lógica de precificação por produto</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">D3</span>
+                <div class="del-content">
+                  <strong>Relatório de Inteligência de Mercado™</strong>
+                  <span>Análise competitiva + lista priorizada de produtos</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">D4</span>
+                <div class="del-content">
+                  <strong>Template de Anúncio Magnético™</strong>
+                  <span>Estrutura profissional + checklist de melhoria contínua</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">D5</span>
+                <div class="del-content">
+                  <strong>Plano Logístico Estratégico™</strong>
+                  <span>Decisão logística por produto + proteção de margem</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">D6</span>
+                <div class="del-content">
+                  <strong>Sistema de Gestão, KPIs e Rotina™</strong>
+                  <span>Rotina semanal + 4 KPIs + plano de próximos passos</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="section-label">Resultados para o Cliente</p>
+            <ul class="results-list">
+              <li>Visibilidade orgânica aumentada em 30 dias</li>
+              <li>Margem protegida sem sair do Buy Box</li>
+              <li>Anúncio competitivo e indexado corretamente</li>
+              <li>ROI visível em 30 a 60 dias</li>
+              <li>Conta ML dominada, base para escalar com inteligência</li>
+            </ul>
+
+            <div class="price-tag">R$ 3.000 – R$ 8.000</div>
+          </div>
+        </div>
+
+        <!-- BLUEPRINT -->
+        <div class="method-card card-bp">
+          <div class="card-header">
+            <p class="card-tag">Entrada B2B Industrial</p>
+            <h3 class="card-name">BLUEPRINT™</h3>
+            <p class="card-subtitle">Coerência e Reposicionamento</p>
+            <div class="card-meta">
+              <div class="meta-item"><strong>8–12 sem</strong>Duração</div>
+              <div class="meta-item"><strong>5–6 sessões</strong>Conduzidas por Thierre</div>
+              <div class="meta-item"><strong>5 entregáveis</strong>Documentos</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="section-label">Perfil do Cliente</p>
+            <p style="font-size:13px;color:#aaa;margin-bottom:20px">Empresa técnica com time competente, clientes satisfeitos e crescimento por indicação — mas que compete por preço porque o mercado não enxerga o diferencial.</p>
+
+            <p class="section-label">Entregáveis</p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="del-num">E1</span>
+                <div class="del-content">
+                  <strong>Diagnóstico Estratégico Beemote</strong>
+                  <span>Estado atual, gargalos e destino da empresa em 18 meses</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E2</span>
+                <div class="del-content">
+                  <strong>Canvas de Posicionamento Beemote</strong>
+                  <span>Segmento-alvo + diferencial técnico + declaração em 1 frase</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E3</span>
+                <div class="del-content">
+                  <strong>Mapa de Oferta — 3 Camadas</strong>
+                  <span>Entrada, core e premium com nome, escopo e preço</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E4</span>
+                <div class="del-content">
+                  <strong>Narrativa Comercial + Argumentário de Preço</strong>
+                  <span>Antes → transformação → depois + 5 argumentos de valor</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E5</span>
+                <div class="del-content">
+                  <strong>Template de Proposta Comercial</strong>
+                  <span>Proposta padronizada que qualquer pessoa do time envia</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="section-label">Resultados para o Cliente</p>
+            <ul class="results-list">
+              <li>Sair da guerra de preço em até 90 dias</li>
+              <li>+15% a +30% de margem em até 6 meses</li>
+              <li>Time sustenta preço sem depender do sócio</li>
+              <li>Proposta enviada em até 24h com qualidade consistente</li>
+              <li>Empresa percebida como referência técnica no nicho</li>
+            </ul>
+
+            <div class="price-tag">R$ 8.000 – R$ 20.000</div>
+          </div>
+        </div>
+
+        <!-- ECOSYSTEM -->
+        <div class="method-card card-eco">
+          <div class="card-header">
+            <p class="card-tag">Consolidação B2B Industrial</p>
+            <h3 class="card-name">ECOSYSTEM™</h3>
+            <p class="card-subtitle">Autoridade e Expansão</p>
+            <div class="card-meta">
+              <div class="meta-item"><strong>10–16 sem</strong>Duração</div>
+              <div class="meta-item"><strong>6–8 sessões</strong>Conduzidas por Thierre</div>
+              <div class="meta-item"><strong>5 entregáveis</strong>Documentos</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="section-label">Perfil do Cliente</p>
+            <p style="font-size:13px;color:#aaa;margin-bottom:20px">Empresa técnica que já tem clareza de posicionamento e oferta estruturada, mas ainda depende de indicação para crescer. Quer pipeline previsível sem colocar o sócio no centro.</p>
+
+            <p class="section-label">Entregáveis</p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="del-num">E1</span>
+                <div class="del-content">
+                  <strong>Plano de Autoridade Técnica</strong>
+                  <span>Inventário de ativos + 3 pilares de conteúdo + plano de presença</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E2</span>
+                <div class="del-content">
+                  <strong>Mapa de Canais e Dependência</strong>
+                  <span>Canais atuais com % dependência + 2 a 3 novos canais para desenvolver</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E3</span>
+                <div class="del-content">
+                  <strong>Processo de Prospecção + Pipeline Básico</strong>
+                  <span>Roteiro de 5 passos + 5 estágios do pipeline + metas calculadas</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E4</span>
+                <div class="del-content">
+                  <strong>Mapa do Ecossistema de Produtos</strong>
+                  <span>3 camadas + jornada do cliente + oportunidades de recorrência + LTV</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">E5</span>
+                <div class="del-content">
+                  <strong>Painel de Métricas + Plano de 90 Dias</strong>
+                  <span>5 métricas com metas + ações concretas por mês</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="section-label">Resultados para o Cliente</p>
+            <ul class="results-list">
+              <li>Autoridade técnica reconhecida antes da proposta chegar</li>
+              <li>Redução de dependência de indicação em 120 dias</li>
+              <li>Pipeline ativo com 2 a 3 canais funcionando</li>
+              <li>LTV 2x a 3x maior em 24 meses</li>
+              <li>Faturamento previsível com 90 dias de antecedência</li>
+            </ul>
+
+            <div class="price-tag">R$ 12.000 – R$ 25.000</div>
+          </div>
+        </div>
+
+        <!-- SOBERANO -->
+        <div class="method-card card-sov">
+          <div class="card-header">
+            <p class="card-tag">Mentoria Premium · Alto Nível</p>
+            <h3 class="card-name">SOBERANO™</h3>
+            <p class="card-subtitle">Governo Total do Nicho</p>
+            <div class="card-meta">
+              <div class="meta-item"><strong>6–12 meses</strong>Duração</div>
+              <div class="meta-item"><strong>Semanal</strong>Acompanhamento</div>
+              <div class="meta-item"><strong>6 entregáveis</strong>+ IA opcional</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="section-label">Perfil do Cliente</p>
+            <p style="font-size:13px;color:#aaa;margin-bottom:20px">Empresário técnico com empresa estruturada (R$500k–R$2M/mês), time em funcionamento e ambição de ser referência absoluta no nicho. Quer parceiro estratégico de alto nível.</p>
+
+            <p class="section-label">Entregáveis</p>
+            <ul class="deliverables-list">
+              <li>
+                <span class="del-num">01</span>
+                <div class="del-content">
+                  <strong>Acompanhamento Semanal</strong>
+                  <span>Sessão semanal 60min com Thierre: métricas, decisões, desbloqueios</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">02</span>
+                <div class="del-content">
+                  <strong>Playbook Comercial Completo</strong>
+                  <span>ICP, qualificação, proposta, negociação, fechamento e follow-up</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">03</span>
+                <div class="del-content">
+                  <strong>Treinamento do Time Comercial</strong>
+                  <span>Pitch, objeções, leitura de dor, proposta e fechamento consultivo</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">04</span>
+                <div class="del-content">
+                  <strong>Implementação de Ferramentas</strong>
+                  <span>Setup de CRM, pipeline visual e automações básicas</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">05</span>
+                <div class="del-content">
+                  <strong>Narrativa Soberana</strong>
+                  <span>Pitch estratégico + manifesto + posicionamento público de liderança</span>
+                </div>
+              </li>
+              <li>
+                <span class="del-num">06</span>
+                <div class="del-content">
+                  <strong>Agentes de IA (opcional)</strong>
+                  <span>2 a 3 agentes para automação de tarefas no comercial e operação</span>
+                </div>
+              </li>
+            </ul>
+
+            <p class="section-label">Resultados para o Cliente</p>
+            <ul class="results-list">
+              <li>Decisão e execução 3x mais rápida</li>
+              <li>Time comercial fecha sem depender do sócio</li>
+              <li>Visibilidade total do funil + previsibilidade de receita</li>
+              <li>Empresário reconhecido como referência antes de abrir a boca</li>
+              <li>Valuation da empresa aumentado</li>
+            </ul>
+
+            <div class="price-tag">R$ 20.000 – R$ 50.000</div>
+          </div>
+        </div>
+
+      </div><!-- /methods-grid -->
+    </div><!-- /tab-architecture -->
+
+    <!-- EXECUTION TAB -->
+    <div class="tab-content" id="tab-execution">
+      <div class="exec-intro">
+        <h2>Framework de Execução</h2>
+        <p>Guia operacional completo para cada método. Sessões detalhadas, roteiros de condução, perguntas obrigatórias e checklists de qualidade para garantir resultado em cada entrega.</p>
+      </div>
+
+      <div class="exec-method-selector">
+        <button class="exec-tab" onclick="switchExec('dom', this)">DOM™</button>
+        <button class="exec-tab" onclick="switchExec('bp', this)">BLUEPRINT™</button>
+        <button class="exec-tab" onclick="switchExec('eco', this)">ECOSYSTEM™</button>
+        <button class="exec-tab" onclick="switchExec('sov', this)">SOBERANO™</button>
+      </div>
+
+      <!-- DOM EXECUTION -->
+      <div class="exec-content" id="exec-dom">
+        <div class="exec-roles">
+          <div class="role-box">
+            <h4 class="dom-accent">Papel do Freelancer</h4>
+            <ul>
+              <li>Conduzir os 6 encontros com o cliente</li>
+              <li>Seguir o roteiro de cada encontro à risca</li>
+              <li>Registrar o que foi discutido na ata pós-encontro</li>
+              <li>Produzir os entregáveis de cada etapa</li>
+              <li>Preencher checklist de qualidade antes de enviar</li>
+              <li>Enviar ao Thierre para revisão — nunca direto ao cliente</li>
+            </ul>
+          </div>
+          <div class="role-box">
+            <h4 class="dom-accent">Papel do Thierre</h4>
+            <ul>
+              <li>Treinar o freelancer antes do primeiro encontro</li>
+              <li>Revisar e aprovar todos os entregáveis</li>
+              <li>Estar disponível para dúvidas em até 24h</li>
+              <li>Fazer entrega final e relacionamento com o cliente</li>
+              <li>Plantar semente de upsell para BLUEPRINT no E6</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sessions-title">6 Encontros — Roteiro Completo</h3>
+        <div class="sessions-list">
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E1</div>
+              <div class="session-info">
+                <div class="session-name">Diagnóstico e Direcionamento Estratégico</div>
+                <div class="session-meta">Pilar Base · 90 min</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Ler a conta do cliente, identificar os principais gargalos e definir o caminho estratégico. O cliente sai com clareza total do cenário atual e um plano de prioridades.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): apresentação + formato + consentimento de gravação</li>
+                <li>Leitura da conta ao vivo (20 min): reputação, anúncios, volume, reclamações</li>
+                <li>Perguntas de diagnóstico (30 min): bloco completo de perguntas abaixo</li>
+                <li>Alinhamento estratégico (20 min): resumo em 3 pontos + prioridades</li>
+                <li>Encerramento (15 min): próximos passos + data do E2</li>
+              </ul>
+              <h5>Perguntas Obrigatórias</h5>
+              <ul>
+                <li>O que você vende, há quanto tempo está no ML e como está sendo essa experiência?</li>
+                <li>Qual é o maior problema que você enfrenta hoje no Mercado Livre?</li>
+                <li>Você tem clareza de quanto custa vender um produto no ML?</li>
+                <li>O que os concorrentes que vendem mais fazem diferente?</li>
+                <li>Qual resultado você quer alcançar ao final do programa?</li>
+              </ul>
+              <h5>O que registrar na Ata (enviar ao Thierre em até 2h)</h5>
+              <ul>
+                <li>Tipo de conta + tempo de operação + métricas atuais</li>
+                <li>Top 3 gargalos — nas palavras exatas do cliente</li>
+                <li>Produto(s) prioritário(s) + resultado esperado pelo cliente</li>
+                <li>Alertas técnicos: reputação, suspensão, pendência fiscal</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E2</div>
+              <div class="session-info">
+                <div class="session-name">Fundação Fiscal e Precificação</div>
+                <div class="session-meta">Pilar Base · 90 min</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Mostrar ao cliente quanto custa realmente vender no ML, construir a lógica de precificação correta e garantir que a estrutura fiscal está adequada.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): recapitular os 3 gargalos do E1</li>
+                <li>Estrutura fiscal básica (20 min): MEI vs. Simples, limites, impacto no ML</li>
+                <li>Levantamento de custos reais (25 min): produto + taxa ML + frete + imposto + embalagem</li>
+                <li>Precificação inteligente (25 min): preço mínimo de equilíbrio + preço ideal com margem</li>
+                <li>Encerramento (15 min): entrega da lógica + data do E3</li>
+              </ul>
+              <h5>⚠️ Instrução Importante</h5>
+              <p>Este encontro aborda fiscal. Você não é contador. Apresente de forma educativa. Se o cliente tiver situação complexa, oriente-o a consultar contador e registre isso na ata.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E3</div>
+              <div class="session-info">
+                <div class="session-name">Domínio do Mercado e Escolha de Produtos</div>
+                <div class="session-meta">Pilar Mercado · 90 min</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Analisar o mercado e a concorrência, identificar oportunidades reais e definir quais produtos priorizar. Cliente sai com lista validada e critérios claros para o futuro.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): recapitular E2</li>
+                <li>Análise de mercado ao vivo (30 min): buscar produtos do cliente no ML, analisar top sellers</li>
+                <li>Identificação de oportunidades (25 min): 2 a 3 oportunidades reais com demanda + concorrência atacável</li>
+                <li>Curadoria de produtos (20 min): lista priorizada + critérios para avaliar novos produtos</li>
+                <li>Encerramento (10 min): data do E4</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E4</div>
+              <div class="session-info">
+                <div class="session-name">Anúncio Magnético™</div>
+                <div class="session-meta">Pilar Mercado · 90 min</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Ensinar o padrão profissional de anúncio e entregar o template que o cliente vai aplicar. Não otimizamos os anúncios por ele — ensinamos o método e entregamos o modelo.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): comparar 1 anúncio ruim vs. 1 excelente — deixar o cliente responder</li>
+                <li>Estrutura do título (20 min): [Palavra-chave] + [Característica] + [Benefício] — máx. 60 chars</li>
+                <li>Imagens de alta conversão (20 min): fundo branco, uso/contexto, detalhe técnico</li>
+                <li>Descrição persuasiva (20 min): problema → solução → benefícios → specs → garantia</li>
+                <li>Prática ao vivo (15 min): cliente preenche o template de 1 anúncio com freelancer ao lado</li>
+                <li>Encerramento (10 min): checklist de melhoria contínua + data do E5</li>
+              </ul>
+              <h5>⚠️ Escopo do E4</h5>
+              <p>Neste encontro você entrega o MODELO — não faz o trabalho por ele. Se o cliente pedir para você fazer os anúncios, explique que o template facilita ele executar com autonomia.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E5</div>
+              <div class="session-info">
+                <div class="session-name">Logística e Performance</div>
+                <div class="session-meta">Pilar Escala · 90 min</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Definir a melhor logística para os produtos do cliente, proteger a margem e garantir que a operação não prejudica a reputação da conta.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): logística no ML impacta preço, visibilidade e reputação</li>
+                <li>Modelos logísticos (25 min): Flex, Coleta, Full ML, Agência — vantagens e custos</li>
+                <li>Análise por produto (30 min): modelo ideal por produto priorizado no E3</li>
+                <li>Proteção de margem logística (20 min): quando vale oferecer frete grátis</li>
+                <li>Encerramento (10 min): plano logístico por produto + data do E6</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num dom-bg" style="color:#fff">E6</div>
+              <div class="session-info">
+                <div class="session-name">Controle, Rotina e Crescimento</div>
+                <div class="session-meta">Pilar Escala · 60 min · Inclui semente BLUEPRINT</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Organizar rotina mínima de gestão, definir KPIs e fechar o programa com clareza de próximos passos — incluindo a abertura para o próximo nível Beemote.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): resumo da jornada completa</li>
+                <li>Rotina mínima semanal (20 min): 30 minutos por dia — reputação, perguntas, vendas, anúncios, margem</li>
+                <li>KPIs essenciais (15 min): taxa de conversão, reputação, ticket médio, margem líquida</li>
+                <li>Plano de crescimento (10 min): 3 próximos passos concretos pós-programa</li>
+                <li>Semente do BLUEPRINT (10 min): apresentação natural do próximo nível</li>
+              </ul>
+              <h5>Script — Plantando a Semente do BLUEPRINT</h5>
+              <p style="font-style:italic;color:#888;border-left:2px solid #333;padding-left:14px;margin-top:8px">"Você agora tem o Mercado Livre estruturado. Mas tem algo que os melhores vendedores do ML têm que vai além do canal: eles constroem uma marca. Uma marca que faz o cliente escolher você — não pelo preço, mas porque confiam em você." — Não force a venda. Plante a semente.</p>
+            </div>
+          </div>
+
+        </div><!-- /sessions-list DOM -->
+
+        <h3 class="sessions-title">Entregáveis DOM — Templates</h3>
+        <div class="exec-del-grid">
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D1</div>
+            <h5>Diagnóstico Estratégico da Operação™</h5>
+            <p>Tipo de conta, reputação atual, volume de vendas, anúncios ativos, 3 gargalos com impacto, produto(s) prioritário(s), resultado esperado, plano de prioridades. Máx. 2 páginas.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D2</div>
+            <h5>Planilha de Custos e Precificação™</h5>
+            <p>Custo aquisição + taxa ML + frete + embalagem + imposto = custo total. Margem mínima desejada. Preço mínimo de equilíbrio. Preço ideal recomendado. Situação: lucrativo / limite / prejuízo.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D3</div>
+            <h5>Relatório de Inteligência de Mercado™</h5>
+            <p>Análise por produto: demanda, ticket médio, concorrência, diferencial possível, decisão (priorizar / monitorar / evitar). Lista priorizada com máx. 3 produtos + critérios futuros.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D4</div>
+            <h5>Template de Anúncio Magnético™</h5>
+            <p>Palavra-chave principal, título (fórmula), imagens (principal, contexto, técnica), descrição (problema → benefícios → specs → garantia) + checklist de melhoria contínua semanal.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D5</div>
+            <h5>Plano Logístico Estratégico™</h5>
+            <p>Por produto: peso/volume, modelo atual, modelo recomendado com justificativa, custo médio de envio, impacto na margem, decisão sobre frete grátis, próximo passo concreto com prazo.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id dom-accent">D6</div>
+            <h5>Sistema de Gestão, KPIs e Rotina™</h5>
+            <p>Rotina semanal 5 dias (30 min/dia), 4 KPIs com metas: conversão, reputação, ticket médio, margem líquida. Plano de próximos passos com 3 ações, prazos e como medir.</p>
+          </div>
+        </div>
+      </div><!-- /exec-dom -->
+
+      <!-- BLUEPRINT EXECUTION -->
+      <div class="exec-content" id="exec-bp">
+        <div class="exec-roles">
+          <div class="role-box">
+            <h4 class="bp-accent">Papel do Thierre</h4>
+            <ul>
+              <li>Conduzir todas as sessões com o cliente</li>
+              <li>Fazer as perguntas e registrar respostas em ata</li>
+              <li>Revisar e aprovar cada entregável antes de enviar</li>
+              <li>Fazer a entrega final ao cliente</li>
+              <li>Colher feedback e ajustar se necessário</li>
+            </ul>
+          </div>
+          <div class="role-box">
+            <h4 class="bp-accent">Papel do Freelancer</h4>
+            <ul>
+              <li>Receber a ata da sessão e transformar em entregável</li>
+              <li>Seguir o template exato definido no framework</li>
+              <li>Preencher o checklist de qualidade antes de enviar</li>
+              <li>Aplicar correções solicitadas por Thierre</li>
+              <li>Nunca entregar diretamente ao cliente sem aprovação</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sessions-title">5 Sessões — Roteiro do Thierre</h3>
+        <div class="sessions-list">
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num bp-bg" style="color:#fff">S1</div>
+              <div class="session-info">
+                <div class="session-name">Diagnóstico Estratégico</div>
+                <div class="session-meta">90 min · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Entender o estado atual da empresa: de onde veio, onde está, o que está travando e onde quer chegar. Base de tudo — sem ela, nenhum entregável tem fundamento real.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Abertura (5 min): sessão é de escuta — você pergunta, eles falam</li>
+                <li>Contexto da empresa (15 min): origem, produtos, clientes, como cresceram</li>
+                <li>Diagnóstico comercial (30 min): perdas, pipeline, dependência do sócio, margem</li>
+                <li>Destino estratégico (20 min): onde quer chegar em 18 meses</li>
+                <li>Encerramento (10 min): resumo em 3 pontos + confirmar com cliente</li>
+              </ul>
+              <h5>Perguntas Obrigatórias</h5>
+              <ul>
+                <li>Qual projeto vocês mais gostam de atender — onde entregam o maior valor?</li>
+                <li>Qual o perfil de cliente que mais dá dor de cabeça ou corrói margem?</li>
+                <li>Quando perdem uma proposta, qual é normalmente o motivo que o cliente dá?</li>
+                <li>O que acontece com o comercial quando você tira o pé por 30 dias?</li>
+                <li>Você consegue dizer qual será o faturamento do próximo trimestre com confiança?</li>
+                <li>Como seria a empresa em 18 meses no cenário ideal?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num bp-bg" style="color:#fff">S2</div>
+              <div class="session-info">
+                <div class="session-name">Posicionamento</div>
+                <div class="session-meta">90 min · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Definir para quem a empresa é a melhor escolha e por qual razão específica ninguém pode replicar. Ao final, a Declaração de Posicionamento precisa existir em rascunho.</p>
+              <h5>3 Eixos de Trabalho</h5>
+              <ul>
+                <li>Eixo 1 — Identidade técnica: o que fazem de melhor, o que os diferencia tecnicamente</li>
+                <li>Eixo 2 — Segmento-alvo: setor + porte + problema específico que ativa a contratação</li>
+                <li>Eixo 3 — Diferencial defensável: o que o concorrente não replica em menos de 2 anos</li>
+              </ul>
+              <h5>Declaração de Posicionamento (modelo)</h5>
+              <p style="font-style:italic;color:#888;border-left:2px solid #333;padding-left:14px;margin-top:8px">"Para [segmento-alvo], somos a única [categoria] que [diferencial], porque [prova]."</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num bp-bg" style="color:#fff">S3</div>
+              <div class="session-info">
+                <div class="session-name">Reestruturação de Oferta</div>
+                <div class="session-meta">90 min · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Organizar o que a empresa vende em camadas claras com nome, escopo e preço — eliminando proposta construída do zero a cada negociação.</p>
+              <h5>Roteiro</h5>
+              <ul>
+                <li>Inventário de oferta (20 min): tudo que a empresa já entregou — incluindo favores não cobrados</li>
+                <li>Análise de margem (20 min): custo real e margem atual por oferta principal</li>
+                <li>Estrutura em 3 camadas (30 min): entrada, core e premium — com nome, escopo e preço</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num bp-bg" style="color:#fff">S4</div>
+              <div class="session-info">
+                <div class="session-name">Narrativa Comercial</div>
+                <div class="session-meta">90 min · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Construir a narrativa que justifica o preço e que qualquer pessoa do time consegue usar — não só o sócio. Cliente sai com o argumentário de valor na cabeça.</p>
+              <h5>Blocos da Sessão</h5>
+              <ul>
+                <li>Narrativa central (30 min): como era a vida do cliente antes vs. depois</li>
+                <li>Cases e provas (20 min): melhor exemplo de transformação com números</li>
+                <li>Argumento de preço (20 min): o que fazer quando o cliente diz "está caro"</li>
+                <li>Frase de posicionamento verbal (15 min): refinando ao vivo o que o sócio diz</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num bp-bg" style="color:#fff">S5</div>
+              <div class="session-info">
+                <div class="session-name">Validação e Entrega Final</div>
+                <div class="session-meta">60 min · Inclui semente ECOSYSTEM</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Apresentar todos os entregáveis, validar o que foi construído e fechar com clareza de próximos passos — abrindo caminho natural para o ECOSYSTEM.</p>
+              <h5>Script — Plantando a Semente do ECOSYSTEM</h5>
+              <p style="font-style:italic;color:#888;border-left:2px solid #333;padding-left:14px;margin-top:8px">"Agora que o posicionamento está claro e a oferta estruturada, o próximo passo natural é fazer o mercado reconhecer isso — construir autoridade e criar outros canais de geração de oportunidade além da indicação. É exatamente isso que o ECOSYSTEM faz."</p>
+            </div>
+          </div>
+
+        </div><!-- /sessions-list BP -->
+
+        <h3 class="sessions-title">Entregáveis BLUEPRINT — Templates</h3>
+        <div class="exec-del-grid">
+          <div class="exec-del-card">
+            <div class="del-id bp-accent">E1</div>
+            <h5>Diagnóstico Estratégico Beemote</h5>
+            <p>Perfil da empresa, faturamento, como cresceu, clientes principais. Top 3 gargalos com impacto em faturamento/margem. Destino em 18 meses + frase de impacto do cliente. Máx. 2 páginas.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id bp-accent">E2</div>
+            <h5>Canvas de Posicionamento Beemote</h5>
+            <p>3 eixos preenchidos + Declaração de Posicionamento no modelo "Para [quem], somos a única [categoria] que [diferencial], porque [prova]." + cliente certo/errado + 3 concorrentes com fraquezas.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id bp-accent">E3</div>
+            <h5>Mapa de Oferta — 3 Camadas</h5>
+            <p>Para cada camada (Entrada, Core, Premium): nome, para quem é, o que inclui, o que NÃO inclui, prazo, faixa de preço, margem estimada. O "não inclui" é obrigatório em todas as camadas.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id bp-accent">E4</div>
+            <h5>Narrativa Comercial + Argumentário</h5>
+            <p>Narrativa antes → transformação → depois. Case principal com números reais. 5 argumentos distintos de preço (custo do problema, ROI, prova, custo da demora, diferencial técnico). Textos-base prontos.</p>
+          </div>
+          <div class="exec-del-card" style="grid-column: span 2">
+            <div class="del-id bp-accent">E5</div>
+            <h5>Template de Proposta Comercial</h5>
+            <p>Capa + 7 seções padronizadas: contexto do desafio, abordagem, o que recebe (do Mapa de Oferta), o que está fora do escopo, cronograma, investimento, por que nós (case + diferencial). Campos em [colchetes] para preenchimento rápido. Entregue em versão editável + exemplo preenchido.</p>
+          </div>
+        </div>
+      </div><!-- /exec-bp -->
+
+      <!-- ECOSYSTEM EXECUTION -->
+      <div class="exec-content" id="exec-eco">
+        <div class="exec-roles">
+          <div class="role-box">
+            <h4 class="eco-accent">Papel do Thierre</h4>
+            <ul>
+              <li>Conduzir todas as sessões</li>
+              <li>Definir posicionamento mínimo na S0 se necessário</li>
+              <li>Revisar e aprovar todos os entregáveis</li>
+              <li>Fazer a entrega ao cliente</li>
+              <li>Plantar semente do SOBERANO na S5</li>
+            </ul>
+          </div>
+          <div class="role-box">
+            <h4 class="eco-accent">Papel do Freelancer</h4>
+            <ul>
+              <li>Receber a ata e transformar em entregável</li>
+              <li>Seguir os templates do framework</li>
+              <li>Preencher checklist de qualidade antes de enviar</li>
+              <li>Nunca entregar direto ao cliente sem aprovação</li>
+              <li>Sinalizar dúvidas antes de preencher por suposição</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sessions-title">Métricas do ECOSYSTEM — O que Medir</h3>
+        <div class="exec-del-grid" style="margin-bottom:40px">
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">M1</div>
+            <h5>Canais ativos além da indicação</h5>
+            <p>Meta: 2 a 3 canais ao final do programa. Medição: mapeamento mensal de origem das oportunidades.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">M2</div>
+            <h5>Oportunidades no pipeline</h5>
+            <p>Meta: calculada na S3 com base em faturamento-alvo. Medição: pipeline atualizado semanalmente.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">M3</div>
+            <h5>LTV médio por cliente (24 meses)</h5>
+            <p>Meta: 2x o valor atual estimado. Medição: revisão trimestral por cliente ativo.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">M4</div>
+            <h5>Redução de dependência do sócio</h5>
+            <p>Meta: de 0% para 30%+ em 120 dias. Medição: rastreamento de origem das oportunidades.</p>
+          </div>
+        </div>
+
+        <h3 class="sessions-title">Sessões — Roteiro Completo</h3>
+        <div class="sessions-list">
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S0</div>
+              <div class="session-info">
+                <div class="session-name">Verificação de Base (obrigatória sem BLUEPRINT)</div>
+                <div class="session-meta">90 min · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Verificar se o cliente tem posicionamento suficiente. Se tiver: confirmar e seguir para S1. Se não tiver: construir o mínimo necessário antes de avançar.</p>
+              <h5>Critério de Decisão</h5>
+              <ul>
+                <li>✓ Posicionamento definido: sabe para quem é, qual o diferencial, diz em 2 frases → confirmar + avançar S1</li>
+                <li>✗ Posicionamento indefinido: resposta vaga ou contraditória → dedicar S0 inteira para construir o mínimo</li>
+              </ul>
+              <h5>Declaração de Posicionamento Mínima</h5>
+              <p>Ao final da S0, o cliente deve conseguir expressar: segmento-alvo específico (setor + porte + problema) + diferencial técnico principal nas próprias palavras.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S1</div>
+              <div class="session-info">
+                <div class="session-name">Diagnóstico e Mapa de Autoridade</div>
+                <div class="session-meta">90 min · Pilar Autoridade Técnica</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Mapear os ativos de autoridade que a empresa já tem e não está usando, definir os 3 pilares de conteúdo técnico e criar o plano de presença realista.</p>
+              <h5>Perguntas Obrigatórias</h5>
+              <ul>
+                <li>Quais casos de sucesso vocês têm que nunca foram documentados ou comunicados?</li>
+                <li>Qual problema técnico vocês já resolveram que concorrentes não conseguiriam?</li>
+                <li>Onde seus clientes ideais buscam informação técnica hoje — LinkedIn, feiras, associações?</li>
+                <li>Se você tivesse que gerar conteúdo técnico por 20 minutos por semana, sobre qual tema nunca ficaria sem assunto?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S2</div>
+              <div class="session-info">
+                <div class="session-name">Mapeamento de Canais B2B</div>
+                <div class="session-meta">90 min · Pilar Canais e Pipeline</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Mapear os canais atuais, identificar a dependência de cada um e definir 2 a 3 novos canais para desenvolver — específicos para o B2B industrial.</p>
+              <h5>Canais B2B Industrial — Referência</h5>
+              <ul>
+                <li>LinkedIn orgânico: autoridade antes do contato · 3 a 6 meses de resultado</li>
+                <li>Prospecção ativa (cold outreach): pipeline rápido · 30 a 60 dias</li>
+                <li>Feiras e eventos do setor: imediato + follow-up</li>
+                <li>Associações (FIESP, FIEP…): credibilidade institucional · 3 a 12 meses</li>
+                <li>Parcerias e indicação estruturada: 1 a 3 meses</li>
+                <li>Conteúdo técnico (artigos, LinkedIn): autoridade de longo prazo · 6 a 12 meses</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S3</div>
+              <div class="session-info">
+                <div class="session-name">Processo de Prospecção e Pipeline</div>
+                <div class="session-meta">90 min · Pilar Canais e Pipeline</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Construir o processo de prospecção que o time executa sem o sócio. Estruturar o pipeline com 5 estágios e calcular a meta de oportunidades abertas por mês.</p>
+              <h5>Pipeline B2B — 5 Estágios</h5>
+              <ul>
+                <li>1. RADAR: prospect identificado e qualificado como ICP</li>
+                <li>2. CONTATO: primeira abordagem realizada, resposta obtida</li>
+                <li>3. DIAGNÓSTICO: reunião de descoberta + dor confirmada</li>
+                <li>4. PROPOSTA: proposta enviada e em avaliação</li>
+                <li>5. FECHAMENTO: contrato assinado ou projeto iniciado</li>
+              </ul>
+              <h5>Cálculo da Meta de Pipeline (ao vivo na S3)</h5>
+              <p style="color:#888;font-size:12px;margin-top:8px">Meta de faturamento ÷ Ticket médio = projetos necessários/mês → ÷ Taxa de conversão = propostas necessárias → ÷ Taxa diagnóstico→proposta = diagnósticos necessários/mês</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S4</div>
+              <div class="session-info">
+                <div class="session-name">Ecossistema de Produtos e LTV</div>
+                <div class="session-meta">90 min · Pilar Ecossistema e LTV</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Objetivo</h5>
+              <p>Mapear todos os produtos, organizar em camadas e identificar oportunidades de recorrência — aumentando o valor por cliente sem precisar prospectar o dobro.</p>
+              <h5>Perguntas Obrigatórias</h5>
+              <ul>
+                <li>O que o cliente mais pede depois que o projeto termina — qual é a continuidade natural?</li>
+                <li>Existe algo que vocês poderiam empacotar como serviço mensal — manutenção, monitoramento, suporte?</li>
+                <li>Quanto vale um cliente ideal para vocês hoje em 24 meses — e quanto poderia valer com ecossistema?</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num eco-bg" style="color:#fff">S5</div>
+              <div class="session-info">
+                <div class="session-name">Validação Final e Próximos Passos</div>
+                <div class="session-meta">60 min · Inclui semente SOBERANO</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>Script — Plantando a Semente do SOBERANO</h5>
+              <p style="font-style:italic;color:#888;border-left:2px solid #333;padding-left:14px;margin-top:8px">"Você agora tem autoridade se construindo, canais ativos e ecossistema com mais valor por cliente. O SOBERANO é para quem quer o próximo nível: acompanhamento semanal comigo, treinamento do time, implementação de ferramentas e narrativa que coloca você como líder reconhecido. Não é para todo mundo — é para quem está pronto para governo total."</p>
+              <h5>Registrar na Ata</h5>
+              <p>Interesse no SOBERANO: alto / médio / nenhum. Interesse alto = Thierre faz follow-up em até 7 dias.</p>
+            </div>
+          </div>
+
+        </div><!-- /sessions ECOSYSTEM -->
+
+        <h3 class="sessions-title">Entregáveis ECOSYSTEM — Templates</h3>
+        <div class="exec-del-grid">
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">E1</div>
+            <h5>Plano de Autoridade Técnica</h5>
+            <p>Inventário de ativos (cases, dados, certificações, depoimentos). 3 pilares de conteúdo distintos com tema, público e formato. Plano de presença com frequência realista e meta mensurável em 90 dias.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">E2</div>
+            <h5>Mapa de Canais e Dependência</h5>
+            <p>Canais atuais com % de dependência (soma 100%). 2 a 3 canais novos com justificativa baseada no perfil. Primeiro passo concreto com prazo + responsável por canal + meta em 90 dias.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">E3</div>
+            <h5>Processo de Prospecção + Pipeline</h5>
+            <p>Roteiro de 5 passos em linguagem natural por canal. 5 estágios do pipeline com critérios objetivos de avanço. Metas calculadas: diagnósticos, propostas e fechamentos/mês. Responsável definido + ferramenta.</p>
+          </div>
+          <div class="exec-del-card">
+            <div class="del-id eco-accent">E4</div>
+            <h5>Mapa do Ecossistema de Produtos</h5>
+            <p>3 camadas distintas (Entrada, Core, Premium) com jornada de progressão. 1 a 2 oportunidades de recorrência realistas. LTV atual vs. LTV potencial com multiplicador calculado.</p>
+          </div>
+          <div class="exec-del-card" style="grid-column: span 2">
+            <div class="del-id eco-accent">E5</div>
+            <h5>Painel de Métricas + Plano de 90 Dias</h5>
+            <p>5 métricas com valor atual (nunca vazio — registrar "não medido" se necessário), metas baseadas nos cálculos das sessões. Plano de 90 dias: Mês 1 (autoridade) + Mês 2 (canais) + Mês 3 (pipeline) — cada mês com 3 ações concretas, responsável e prazo.</p>
+          </div>
+        </div>
+      </div><!-- /exec-eco -->
+
+      <!-- SOBERANO EXECUTION -->
+      <div class="exec-content" id="exec-sov">
+        <div style="background:#111;border:1px solid #1e1e1e;padding:28px 32px;margin-bottom:32px">
+          <h4 style="font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:#e8a040;margin-bottom:12px">Pré-Requisitos de Entrada</h4>
+          <p style="font-size:14px;color:#aaa">Ter passado pelo BLUEPRINT e/ou ECOSYSTEM, ou avaliação de entrada direta pelo Thierre. Acesso ao canal direto com Thierre via WhatsApp para decisões urgentes (resposta em até 24h). Relatório mensal de progresso com métricas de resultado por entregável.</p>
+        </div>
+
+        <div class="exec-roles">
+          <div class="role-box">
+            <h4 class="sov-accent">Formato do Programa</h4>
+            <ul>
+              <li>Duração: 6 a 12 meses (programa contínuo)</li>
+              <li>Sessão semanal de 60 min com Thierre</li>
+              <li>Sessões temáticas mensais de implementação (120 min)</li>
+              <li>Canal direto via WhatsApp — resposta em até 24h</li>
+              <li>Relatório mensal de progresso por entregável</li>
+            </ul>
+          </div>
+          <div class="role-box">
+            <h4 class="sov-accent">Perfil do Cliente Ideal</h4>
+            <ul>
+              <li>Faturamento: R$500k a R$2M/mês</li>
+              <li>Time em funcionamento, operação estruturada</li>
+              <li>Ambição de ser referência absoluta no nicho</li>
+              <li>Não quer consultoria pontual — quer parceiro estratégico</li>
+              <li>Quer governo total do nicho, não crescimento incremental</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sessions-title">6 Entregáveis do SOBERANO</h3>
+        <div class="sessions-list">
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">01</div>
+              <div class="session-info">
+                <div class="session-name">Acompanhamento Semanal</div>
+                <div class="session-meta">60 min / semana · Thierre conduz</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que acontece</h5>
+              <p>Sessão semanal de 60 minutos com Thierre. Revisão de métricas da semana, decisões estratégicas pendentes e desbloqueio de gargalos operacionais e comerciais.</p>
+              <h5>Resultado Mensurável</h5>
+              <p>Velocidade de decisão e execução 3x mais rápida. Gargalos desbloqueados antes de virar problema.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">02</div>
+              <div class="session-info">
+                <div class="session-name">Playbook Comercial Completo</div>
+                <div class="session-meta">Entregável estruturado</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que inclui</h5>
+              <ul>
+                <li>ICP documentado com critérios de qualificação</li>
+                <li>Processo de qualificação de leads</li>
+                <li>Estrutura de proposta e negociação</li>
+                <li>Roteiro de fechamento consultivo</li>
+                <li>Cadência de follow-up por estágio do pipeline</li>
+              </ul>
+              <h5>Resultado Mensurável</h5>
+              <p>Time vende sem depender do sócio para cada etapa do processo comercial.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">03</div>
+              <div class="session-info">
+                <div class="session-name">Treinamento do Time Comercial</div>
+                <div class="session-meta">Capacitação prática</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que cobre</h5>
+              <ul>
+                <li>Pitch de prospecção e abertura de conversa</li>
+                <li>Tratamento de objeções comuns do nicho</li>
+                <li>Leitura de dor e diagnóstico consultivo</li>
+                <li>Apresentação de proposta com argumentário de valor</li>
+                <li>Fechamento consultivo sem dar desconto</li>
+              </ul>
+              <h5>Resultado Mensurável</h5>
+              <p>Time fecha negócios com autonomia e consistência. Taxa de conversão mensurável e crescente.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">04</div>
+              <div class="session-info">
+                <div class="session-name">Implementação de Ferramentas</div>
+                <div class="session-meta">Setup e configuração</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que inclui</h5>
+              <ul>
+                <li>Setup e configuração de CRM adaptado ao processo comercial</li>
+                <li>Pipeline visual com estágios e critérios de avanço</li>
+                <li>Automações básicas para tarefas repetitivas</li>
+                <li>Dashboard de métricas para acompanhamento</li>
+              </ul>
+              <h5>Resultado Mensurável</h5>
+              <p>Visibilidade total do funil + previsibilidade de receita com 90 dias de antecedência.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">05</div>
+              <div class="session-info">
+                <div class="session-name">Narrativa Soberana</div>
+                <div class="session-meta">Posicionamento público de liderança</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que inclui</h5>
+              <ul>
+                <li>Pitch estratégico do empresário (verbal + escrito)</li>
+                <li>Manifesto da empresa — posição clara no mercado</li>
+                <li>Posicionamento público como líder do nicho</li>
+                <li>Estratégia de visibilidade pessoal do fundador</li>
+              </ul>
+              <h5>Resultado Mensurável</h5>
+              <p>Empresário reconhecido como referência antes de abrir a boca em qualquer negociação.</p>
+            </div>
+          </div>
+
+          <div class="session-item" onclick="toggleSession(this)">
+            <div class="session-header">
+              <div class="session-num sov-bg" style="color:#fff">06</div>
+              <div class="session-info">
+                <div class="session-name">Agentes de IA (opcional)</div>
+                <div class="session-meta">Automação inteligente</div>
+              </div>
+              <span class="session-chevron">▾</span>
+            </div>
+            <div class="session-body">
+              <h5>O que inclui</h5>
+              <ul>
+                <li>Identificação de 2 a 3 pontos de automação de alto impacto</li>
+                <li>Implementação de agentes para tarefas repetitivas no comercial</li>
+                <li>Automação de follow-ups e qualificação inicial de leads</li>
+                <li>Integração com as ferramentas já implementadas (entregável 04)</li>
+              </ul>
+              <h5>Resultado Mensurável</h5>
+              <p>Redução de tempo em tarefas manuais e escalabilidade operacional sem aumento proporcional de equipe.</p>
+            </div>
+          </div>
+
+        </div><!-- /sessions SOBERANO -->
+      </div><!-- /exec-sov -->
+
+    </div><!-- /tab-execution -->
+
+  </div><!-- /overlay-panel -->
+</div><!-- /overlay -->
+
+
+<!-- Lógica — edite js/arquitetura.js para mudar comportamento -->
+<script src="js/arquitetura.js"></script>
+
+</body>
+</html>

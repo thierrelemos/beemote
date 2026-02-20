@@ -1,0 +1,115 @@
+# ═══════════════════════════════════════════════════════════
+# beemöte · Decap CMS — config.yml
+# Define o que aparece no painel de edição em /admin
+# ═══════════════════════════════════════════════════════════
+
+backend:
+  name: git-gateway   # Conecta ao GitHub via Netlify Identity
+  branch: main        # Troque para "master" se o seu repo usar master
+
+media_folder: "assets/img"
+public_folder: "/assets/img"
+
+collections:
+
+  # ── CONFIGURAÇÕES DO SITE ─────────────────────────────
+  - name: "site"
+    label: "⚙️ Configurações do Site"
+    files:
+      - name: "config"
+        label: "Geral (cores, textos, admin)"
+        file: "site.json"
+        format: json
+        fields:
+          - label: "Marca"
+            name: "marca"
+            widget: "object"
+            fields:
+              - { label: "Nome do sistema", name: "nome",        widget: "string" }
+              - { label: "Tagline",         name: "tagline",     widget: "string" }
+              - { label: "Nome do admin",   name: "admin_nome",  widget: "string" }
+              - { label: "E-mail do admin", name: "admin_email", widget: "string" }
+              - { label: "Senha do admin",  name: "admin_senha", widget: "string" }
+
+          - label: "Cores"
+            name: "cores"
+            widget: "object"
+            fields:
+              - { label: "Fundo principal",     name: "bg",     widget: "color" }
+              - { label: "Fundo secundário",    name: "bg2",    widget: "color" }
+              - { label: "Cards",               name: "bg3",    widget: "color" }
+              - { label: "Cor primária",        name: "lime",   widget: "color" }
+              - { label: "Cor primária escura", name: "lime2",  widget: "color" }
+              - { label: "Blueprint",           name: "bp",     widget: "color" }
+              - { label: "Ecosystem",           name: "eco",    widget: "color" }
+              - { label: "Soberano",            name: "sov",    widget: "color" }
+              - { label: "DOM",                 name: "dom",    widget: "color" }
+              - { label: "Texto branco",        name: "white",  widget: "color" }
+              - { label: "Texto apagado",       name: "muted2", widget: "color" }
+              - { label: "Erro",                name: "danger", widget: "color" }
+
+          - label: "Textos da Interface"
+            name: "textos"
+            widget: "object"
+            fields:
+              - { label: "Título do login",    name: "login_titulo",  widget: "string" }
+              - { label: "Subtítulo do login", name: "login_sub",     widget: "string" }
+              - { label: "Mensagem de erro",   name: "login_erro",    widget: "string" }
+              - { label: "Botão Entrar",       name: "btn_entrar",    widget: "string" }
+              - { label: "Saudação cliente",   name: "welcome_greet", widget: "string" }
+              - { label: "Menu Dashboard",     name: "nav_dashboard", widget: "string" }
+              - { label: "Menu Clientes",      name: "nav_clientes",  widget: "string" }
+              - { label: "Menu Entregas",      name: "nav_entregas",  widget: "string" }
+              - { label: "Menu Sessões",       name: "nav_sessoes",   widget: "string" }
+              - { label: "Menu Tarefas",       name: "nav_tarefas",   widget: "string" }
+
+          - label: "URLs do Google Sheets"
+            name: "sheets"
+            widget: "object"
+            fields:
+              - { label: "Aba usuarios", name: "usuarios", widget: "string" }
+              - { label: "Aba clientes", name: "clientes", widget: "string" }
+              - { label: "Aba entregas", name: "entregas", widget: "string" }
+              - { label: "Aba sessoes",  name: "sessoes",  widget: "string" }
+              - { label: "Aba tarefas",  name: "tarefas",  widget: "string" }
+              - { label: "Aba backlog",  name: "backlog",  widget: "string" }
+
+  # ── PÁGINAS DO FRAMEWORK ──────────────────────────────
+  - name: "framework"
+    label: "📄 Conteúdo do Framework"
+    files:
+      - name: "secoes"
+        label: "Seções e Textos do Framework"
+        file: "framework/content.json"
+        format: json
+        fields:
+          - label: "Título da página"
+            name: "titulo"
+            widget: "string"
+          - label: "Seções"
+            name: "secoes"
+            widget: "list"
+            label_singular: "Seção"
+            fields:
+              - { label: "ID",       name: "id",     widget: "string", hint: "Ex: marca, icp, kpis" }
+              - { label: "Título",   name: "titulo", widget: "string" }
+              - { label: "Subtítulo",name: "sub",    widget: "string", required: false }
+              - { label: "Conteúdo", name: "corpo",  widget: "markdown", required: false }
+
+      - name: "arquitetura"
+        label: "Arquitetura de Domínio — Textos"
+        file: "framework/arquitetura-content.json"
+        format: json
+        fields:
+          - label: "Título da página"
+            name: "titulo"
+            widget: "string"
+          - label: "Métodos"
+            name: "metodos"
+            widget: "list"
+            label_singular: "Método"
+            fields:
+              - { label: "ID",        name: "id",       widget: "string" }
+              - { label: "Nome",      name: "nome",     widget: "string" }
+              - { label: "Tagline",   name: "tagline",  widget: "string" }
+              - { label: "Descrição", name: "descricao",widget: "text" }

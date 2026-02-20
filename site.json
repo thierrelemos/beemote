@@ -1,0 +1,62 @@
+{
+  "marca": {
+    "nome":    "beemöte",
+    "tagline": "Sistema de Acompanhamento · v2.0",
+    "admin_nome":   "Thierre Lemos",
+    "admin_email":  "admin@beemote.com",
+    "admin_senha":  "admin123"
+  },
+
+  "cores": {
+    "bg":        "#09090B",
+    "bg2":       "#111114",
+    "bg3":       "#18181C",
+    "border":    "#27272A",
+    "white":     "#FAFAF9",
+    "muted":     "#52525B",
+    "muted2":    "#A1A1AA",
+    "lime":      "#C8F135",
+    "lime2":     "#A8D120",
+    "bp":        "#8B5CF6",
+    "eco":       "#22C55E",
+    "sov":       "#F59E0B",
+    "dom":       "#3B82F6",
+    "danger":    "#EF4444"
+  },
+
+  "textos": {
+    "login_titulo":  "Acesse sua conta",
+    "login_sub":     "Entre com suas credenciais para continuar.",
+    "login_erro":    "E-mail ou senha incorretos.",
+    "btn_entrar":    "Entrar",
+    "btn_sair":      "↪ Sair",
+    "btn_sync":      "↻ Sincronizar",
+    "nav_dashboard": "Dashboard",
+    "nav_clientes":  "Clientes",
+    "nav_sheets":    "Google Sheets",
+    "nav_editor":    "Editor do Site",
+    "nav_visao":     "Visão Geral",
+    "nav_entregas":  "Entregas",
+    "nav_sessoes":   "Sessões",
+    "nav_tarefas":   "Tarefas & Backlog",
+    "welcome_greet": "Bem-vindo de volta",
+    "welcome_sub":   "em andamento.",
+    "empty_projeto": "Carregando projeto..."
+  },
+
+  "metodos": {
+    "blueprint":  "BLUEPRINT",
+    "ecosystem":  "ECOSYSTEM",
+    "soberano":   "SOBERANO",
+    "dom":        "DOM"
+  },
+
+  "sheets": {
+    "usuarios": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=121806848&single=true&output=csv",
+    "clientes": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=700001856&single=true&output=csv",
+    "entregas": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=24544630&single=true&output=csv",
+    "sessoes":  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=1396065380&single=true&output=csv",
+    "tarefas":  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=2091114867&single=true&output=csv",
+    "backlog":  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRGuUClir0wsSD3wdaAD5n9LzrRkPno9gPLOVqJkkGPacG-3T8Oaiq5-f8pDjP49PccvfukXgL-Lk4J/pub?gid=1917180962&single=true&output=csv"
+  }
+}
